@@ -35,4 +35,6 @@ Python, Go, SQL, TypeScript · LangChain, RAG, evals, OpenAI API · FastAPI, Dja
 
 - [Home (Desk)](https://grigolin.org/): profile, experience, websites, projects.
 - [Terminal view](https://grigolin.org/terminal/): the same content as plain text.
+- [Garden](https://grigolin.org/garden/): guitar tabs, links and reading.
+- [Preciso Me Encontrar, guitar tab](https://grigolin.org/garden/preciso-me-encontrar/): Candeia's samba as recorded by Cartola, with Fabio Machado's 6-string baixaria ([plain text](https://grigolin.org/garden/preciso-me-encontrar/tab.txt)).
 - [Résumé (PDF)](https://grigolin.org/resources/resume.pdf)

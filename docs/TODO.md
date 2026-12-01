@@ -4,7 +4,7 @@ Open items after the Nov 2026 redesign. They're grouped by who has to act and ro
 
 ## Content (needs you)
 
-- [ ] **Garden.** Add your first links and reading to `GARDEN` at the top of `garden/index.html`; every section currently shows "Nothing planted here yet".
+- [ ] **Garden.** Tabs has its first song; add links and reading to `GARDEN` at the top of `garden/index.html` (those sections still show "Nothing planted here yet").
 - [ ] **Writing tile.** Publish a first note, then replace the "Nothing published yet" placeholder and decide where posts live (for example `/writing/`). Highest-value post for search and AI answers: how you evaluate a legal research agent across 20+ jurisdictions (clear it with Concurrences first). Add each post to `sitemap.xml` and `llms.txt`.
 - [ ] **Mentions elsewhere.** A Concurrences team page, talk or meetup bios, cross-posts linking back. Add each profile to `sameAs` in the Desk's JSON-LD.
 - [ ] **Copy check.**
@@ -25,7 +25,7 @@ Open items after the Nov 2026 redesign. They're grouped by who has to act and ro
 ## Maintainability
 
 - [ ] **Shared theme code.**
-  - The theme toggle is implemented four times: two near-identical copies on the Desk and Garden, plus variants on the Desktop and Terminal. Extract the shared logic and the small helpers (`store`, `esc`, `t`) into one deferred `js/site.js`. Keep the tiny inline `<head>` snippet so there's no flash.
+  - The theme toggle is implemented five times: near-identical copies on the Desk, the Garden and its tab pages, plus variants on the Desktop and Terminal. Extract the shared logic and the small helpers (`store`, `esc`, `t`) into one deferred `js/site.js`. Keep the tiny inline `<head>` snippet so there's no flash.
   - The dark-rule pattern (each dark style written twice) is easy to forget. A small build-free lint script could check that every `prefers-color-scheme:dark` rule has a matching `[data-theme=dark]` copy.
 - [ ] **Unused CSS.** Run a pass after any tile is removed. A leftover from the removed Stats tile slipped through once.
 
@@ -48,7 +48,6 @@ Open items after the Nov 2026 redesign. They're grouped by who has to act and ro
 
 - [ ] **Search check-in (early Dec 2026).** In Search Console: does grigolin.org rank for "Guilherme Grigolin", any structured-data errors, are the side sites' `/sobre` pages indexed. Test the homepage at https://search.google.com/test/rich-results. Check Bing processed the sitemap.
 - [ ] **Résumé PDF metadata.** `resources/resume.pdf` is in the sitemap, but its Author field says "LaTeX with hyperref". Set `pdfauthor={Guilherme Grigolin}` and `pdftitle` in the LaTeX source (not in this repo) and re-export.
-- [ ] **Garden in the sitemap.** Add `/garden/` to `sitemap.xml` once it has content.
 
 ## Housekeeping (your call)
 
