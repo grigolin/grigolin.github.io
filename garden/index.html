@@ -106,7 +106,7 @@ footer{margin-top:64px;color:var(--mid);font-size:12.5px}
     <div class="trees" id="trees" aria-hidden="true"></div>
     <h1 data-i="title">Garden</h1>
     <p data-i="intro">A slowly growing collection of links, reading and things I find interesting. Nothing here is finished.</p>
-    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <nav class="tabs" id="sections" aria-label="Sections"></nav>
   </header>
 
   <main id="main"></main>
@@ -116,7 +116,7 @@ footer{margin-top:64px;color:var(--mid);font-size:12.5px}
 <script>
 /* ------------------------------------------------------------------
    GARDEN — edit this list to add things. Newest first within a section.
-   { title, url (optional), source (optional: site, author, year), note (optional, en/pt or a plain string) }
+   { title, url (optional; external links open in a new tab, relative ones like 'song/' in this one), source (optional: site, author, year), note (optional, en/pt or a plain string) }
    Example:
    reading: [
      { title: 'Attention Is All You Need', url: 'https://arxiv.org/abs/1706.03762', source: 'Vaswani et al., 2017',
@@ -124,6 +124,11 @@ footer{margin-top:64px;color:var(--mid);font-size:12.5px}
    ],
 ------------------------------------------------------------------ */
 const GARDEN = {
+  tabs: [
+    { title: 'Preciso Me Encontrar', url: 'preciso-me-encontrar/', source: 'Candeia · Cartola',
+      note: { en: "Fabio Machado's 6-string version of Dino 7 Cordas' baixaria, with chord diagrams.",
+              pt: 'A versão para 6 cordas do Fabio Machado da baixaria do Dino 7 Cordas, com desenhos dos acordes.' } },
+  ],
   reading: [],
   links: [],
   tools: [],
@@ -133,11 +138,11 @@ const GARDEN = {
 const I18N = {
   en: { back: '← grigolin.org', title: 'Garden', intro: 'A slowly growing collection of links, reading and things I find interesting. Nothing here is finished.',
         foot: 'Planted in São Paulo.', empty: 'Nothing planted here yet.',
-        reading: 'Reading', links: 'Links', tools: 'Tools', ideas: 'Ideas',
+        tabs: 'Tabs', reading: 'Reading', links: 'Links', tools: 'Tools', ideas: 'Ideas',
         toDark: 'Switch to dark theme', toLight: 'Switch to light theme', auto: 'following your device', manual: 'chosen by you. Click again to follow your device', dark: 'Dark', light: 'Light' },
   pt: { back: '← grigolin.org', title: 'Jardim', intro: 'Uma coleção que cresce devagar: links, leituras e coisas que acho interessantes. Nada aqui está pronto.',
         foot: 'Plantado em São Paulo.', empty: 'Nada plantado aqui ainda.',
-        reading: 'Leituras', links: 'Links', tools: 'Ferramentas', ideas: 'Ideias',
+        tabs: 'Cifras', reading: 'Leituras', links: 'Links', tools: 'Ferramentas', ideas: 'Ideias',
         toDark: 'Mudar para o tema escuro', toLight: 'Mudar para o tema claro', auto: 'seguindo o seu dispositivo', manual: 'escolhido por você. Clique de novo para seguir o dispositivo', dark: 'Escuro', light: 'Claro' },
 };
 let LANG = (() => { try { return JSON.parse(localStorage.getItem('lang')) === 'pt' ? 'pt' : 'en'; } catch { return 'en'; } })();
@@ -151,12 +156,13 @@ function render() {
   document.querySelectorAll('[data-i]').forEach((el) => { el.textContent = t(el.dataset.i); });
   document.querySelectorAll('#lang button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === LANG));
   const keys = Object.keys(GARDEN);
-  document.getElementById('tabs').innerHTML = keys.map((k) => `<a href="#${k}">${t(k)}<em>${GARDEN[k].length}</em></a>`).join('');
+  document.getElementById('sections').innerHTML = keys.map((k) => `<a href="#${k}">${t(k)}<em>${GARDEN[k].length}</em></a>`).join('');
   document.getElementById('main').innerHTML = keys.map((k) => {
     const items = GARDEN[k];
     const body = items.length ? items.map((it) => {
-      const inner = `<span class="t">${esc(txt(it.title))}${it.url ? ' ↗' : ''}</span><span class="src">${esc(txt(it.source))}</span>${it.note ? `<span class="n">${esc(txt(it.note))}</span>` : ''}`;
-      return `<li>${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="item">${inner}</div>`}</li>`;
+      const ext = !!it.url && new URL(it.url, location.href).origin !== location.origin;
+      const inner = `<span class="t">${esc(txt(it.title))}${ext ? ' ↗' : ''}</span><span class="src">${esc(txt(it.source))}</span>${it.note ? `<span class="n">${esc(txt(it.note))}</span>` : ''}`;
+      return `<li>${it.url ? `<a href="${esc(it.url)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${inner}</a>` : `<div class="item">${inner}</div>`}</li>`;
     }).join('') : `<li class="empty">${leaf}${t('empty')}</li>`;
     return `<section id="${k}"><h2>${t(k)}</h2><ol>${body}</ol></section>`;
   }).join('');

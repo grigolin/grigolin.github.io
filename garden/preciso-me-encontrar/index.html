@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Preciso Me Encontrar · Tab · Guilherme Grigolin</title>
+<link rel="canonical" href="https://grigolin.org/garden/preciso-me-encontrar/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Guilherme Grigolin">
+<meta property="og:image" content="https://grigolin.org/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Guilherme Grigolin — AI engineer, remote from Brazil">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Preciso Me Encontrar · 6-string baixaria tab">
+<meta property="og:url" content="https://grigolin.org/garden/preciso-me-encontrar/">
+<meta name="description" content="Full tab of Preciso Me Encontrar (Candeia, recorded by Cartola) for 6-string guitar: Fabio Machado's adaptation of Dino 7 Cordas' baixaria, with chord diagrams.">
+<meta property="og:description" content="Full tab of Preciso Me Encontrar (Candeia, recorded by Cartola) for 6-string guitar: Fabio Machado's adaptation of Dino 7 Cordas' baixaria, with chord diagrams.">
+<meta name="theme-color" content="#ececea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
+<script>/* saved theme before first paint (shared with the Desk and Terminal) */try{var th=localStorage.getItem('theme');if(th==='light'||th==='dark')document.documentElement.dataset.theme=th}catch(e){}</script>
+<script>try{var l=localStorage.getItem('lang');if(l==='"pt"'||l==='pt')document.documentElement.lang='pt-BR'}catch(e){}</script>
+<link rel="preload" href="../../fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Geist and JetBrains Mono (SIL OFL 1.1), self-hosted variable fonts */
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url(../../fonts/geist-latin.woff2) format('woff2')}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:100 800;font-display:swap;src:url(../../fonts/jetbrains-mono-latin.woff2) format('woff2')}
+/* Same palette as the Garden. Tabs are plain monospace text; chord names open a diagram. */
+:root{
+  --bg:#ececea; --card:#f8f8f6; --fg:#1b1b1a; --mid:#686864; --faint:#a3a39e; --tabline:#70706b; --line:rgba(0,0,0,.07); --acc:#3a6df0; --leaf:#4f8a3c; --chord:#c2410c; --pop:#f8f8f6; --ring:rgba(0,0,0,.07);
+  --shadow:0 1px 0 rgba(255,255,255,.9) inset,0 1px 2px rgba(0,0,0,.05),0 6px 16px -8px rgba(0,0,0,.12);
+  --sans:Geist,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --tabfs:13px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#0d0d0d; --card:#171717; --fg:#ededed; --mid:#8c8c8c; --faint:#4a4a4a; --tabline:#858583; --line:rgba(255,255,255,.07); --acc:#7aa2ff; --leaf:#8cc777; --chord:#fb923c; --pop:#222221; --ring:rgba(255,255,255,.12);
+  --shadow:0 1px 0 rgba(255,255,255,.05) inset,0 6px 20px -8px rgba(0,0,0,.6); color-scheme:dark;
+}}:root[data-theme=dark]{
+  --bg:#0d0d0d; --card:#171717; --fg:#ededed; --mid:#8c8c8c; --faint:#4a4a4a; --tabline:#858583; --line:rgba(255,255,255,.07); --acc:#7aa2ff; --leaf:#8cc777; --chord:#fb923c; --pop:#222221; --ring:rgba(255,255,255,.12);
+  --shadow:0 1px 0 rgba(255,255,255,.05) inset,0 6px 20px -8px rgba(0,0,0,.6); color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:40px max(20px,env(safe-area-inset-right)) 120px max(20px,env(safe-area-inset-left))}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--mid)}
+.top a{display:inline-flex;align-items:center;gap:6px;transition:color .2s}
+.top a:hover{color:var(--fg)}
+.prefs{display:inline-flex;align-items:center;gap:8px}
+.themebtn{all:unset;cursor:pointer;position:relative;width:28px;height:28px;border-radius:999px;display:grid;place-items:center;color:var(--mid);transition:background .2s,color .2s,transform .15s}
+.themebtn:hover{background:var(--card);color:var(--fg)}
+.themebtn:active{transform:scale(.9)}
+.themebtn:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.themebtn svg{grid-area:1/1;width:16px;height:16px;transition:transform .5s cubic-bezier(.2,.9,.25,1.08),opacity .25s}
+.themebtn .moon{opacity:0;transform:rotate(-70deg) scale(.4)}
+:root[data-theme=dark] .themebtn .sun{opacity:0;transform:rotate(70deg) scale(.4)}
+:root[data-theme=dark] .themebtn .moon{opacity:1;transform:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .themebtn .sun{opacity:0;transform:rotate(70deg) scale(.4)}:root:not([data-theme=light]) .themebtn .moon{opacity:1;transform:none}}
+.themebtn .auto{position:absolute;right:3px;bottom:3px;width:6px;height:6px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 2px var(--bg);transform:scale(0);transition:transform .3s cubic-bezier(.2,.9,.25,1.08)}
+.themebtn[data-auto="true"] .auto{transform:none}
+html.theming::view-transition-old(root){animation:none}
+html.theming::view-transition-new(root){animation:theme-reveal .6s cubic-bezier(.4,0,.2,1) both}
+@keyframes theme-reveal{from{clip-path:circle(0 at var(--tx) var(--ty))}to{clip-path:circle(var(--tr) at var(--tx) var(--ty))}}
+.seg{display:inline-flex;padding:2px;border-radius:999px;background:var(--card);box-shadow:var(--shadow)}
+.seg button{all:unset;cursor:pointer;height:24px;min-width:34px;padding:0 9px;display:grid;place-items:center;border-radius:999px;font:500 12px/1 var(--sans);color:var(--mid);transition:color .2s,background .2s}
+.seg button[aria-pressed="true"]{color:var(--fg);background:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--acc)}
+
+header{margin:52px 0 28px}
+.kicker{font-size:13px;color:var(--mid);display:flex;gap:8px;align-items:center}
+.kicker svg{width:15px;height:15px;color:var(--leaf)}
+h1{margin:10px 0 0;font-size:34px;font-weight:600;letter-spacing:-.035em;line-height:1.1}
+.by{margin:6px 0 0;color:var(--mid);font-size:17px;letter-spacing:-.01em}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.chip{height:28px;padding:0 11px;border-radius:999px;background:var(--card);box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--mid)}
+.chip b{font-weight:500;color:var(--fg)}
+.intro{margin:18px 0 0;color:var(--mid);font-size:14.5px;max-width:62ch;text-wrap:pretty}
+.intro a,.credits a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px;transition:text-decoration-color .2s}
+.intro a:hover,.credits a:hover{text-decoration-color:var(--fg)}
+
+/* toolbar */
+.bar{position:sticky;top:10px;z-index:5;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px;padding:6px;border-radius:999px;background:color-mix(in srgb,var(--card) 96%,transparent);box-shadow:0 0 0 1px var(--ring),var(--shadow);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);width:max-content;max-width:100%}
+.bar button,.bar a{all:unset;cursor:pointer;height:28px;padding:0 11px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;font:500 12.5px/1 var(--sans);color:var(--mid);transition:color .2s,background .2s}
+.bar button:hover,.bar a:hover{color:var(--fg);background:var(--bg)}
+.bar button:focus-visible,.bar a:focus-visible{outline:2px solid var(--acc)}
+.bar button[aria-pressed="true"]{color:var(--fg);background:var(--bg)}
+.bar svg{width:14px;height:14px}
+.bar .sep{width:1px;height:16px;background:var(--line)}
+.bar .val{font:500 12px/1 var(--mono);color:var(--mid);min-width:3ch;text-align:center}
+@media (pointer:coarse){.bar button,.bar a{height:40px;min-width:40px;justify-content:center;padding:0 10px}.seg button{height:34px;min-width:40px}}
+@media (max-width:520px){.bar{gap:2px;padding:4px;flex-wrap:nowrap}.bar .sep{display:none}.bar button,.bar a{min-width:38px;padding:0 6px}.bar .val{min-width:3ch}}
+@media (max-width:380px){.bar button,.bar a{min-width:34px;padding:0 4px}}
+.hint{display:none;margin:0 0 4px;font-size:12.5px;color:var(--mid)}
+
+/* chord diagrams */
+section{margin-top:40px;scroll-margin-top:64px}
+section > h2{margin:0 0 4px;font-size:20px;font-weight:600;letter-spacing:-.02em;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+section > h2 .cue{font-size:14px;font-weight:400;font-style:italic;color:var(--mid);letter-spacing:0}
+section > .note{margin:0 0 12px;color:var(--mid);font-size:14px}
+.chords{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin-top:12px}
+.dg{background:var(--card);box-shadow:var(--shadow);border-radius:14px;padding:10px 6px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;scroll-margin-top:70px;transition:box-shadow .3s}
+.dg b{font:600 13px/1.2 var(--mono);color:var(--chord)}
+.dg svg{width:84px;height:auto;display:block}
+.dg.hl{box-shadow:0 0 0 2px var(--chord),var(--shadow)}
+.aka{margin:10px 0 0;color:var(--mid);font-size:13px}
+svg .str,svg .fret{stroke:var(--mid);stroke-width:1}
+svg .nut{stroke:var(--fg);stroke-width:3.2}
+svg .dot{fill:var(--fg)}
+svg .mk{fill:none;stroke:var(--mid);stroke-width:1.2}
+svg .num{fill:var(--mid);font:500 8px var(--mono)}
+svg .bar{fill:var(--fg)}
+
+/* tab blocks */
+.part{margin-top:14px;background:var(--card);box-shadow:var(--shadow);border-radius:16px;overflow:hidden}
+.part p{margin:0;padding:12px 16px 0;font-size:14px;color:var(--mid);text-wrap:pretty}
+pre{margin:0;padding:10px 16px 14px;overflow-x:auto;font:400 var(--tabfs)/1.32 var(--mono);font-variant-ligatures:none;font-feature-settings:"calt" 0,"liga" 0;color:var(--tabline);-webkit-text-size-adjust:none;tab-size:4}
+pre.ov{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+pre.ov.end{-webkit-mask-image:none;mask-image:none}
+pre .s{color:var(--mid)}
+pre .n{color:var(--fg);font-weight:700}
+pre .c{color:var(--chord);font-weight:600;cursor:pointer;border-radius:4px;padding:6px 3px;margin:-6px -3px}
+pre .c:hover,pre .c.on{background:color-mix(in srgb,var(--chord) 14%,transparent)}
+pre .w{color:var(--mid)}
+
+/* chord popover */
+.pop{position:absolute;z-index:20;background:var(--pop);border-radius:14px;padding:10px 10px 8px;box-shadow:0 0 0 1px var(--ring),0 12px 32px -10px rgba(0,0,0,.45);display:none;flex-direction:column;align-items:center;gap:4px;pointer-events:none}
+.pop.on{display:flex}
+.pop b{font:600 13px/1.2 var(--mono);color:var(--chord)}
+.pop svg{width:96px;height:auto}
+.pop code{font:400 11px var(--mono);color:var(--mid)}
+
+.form{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.form a{height:30px;padding:0 12px;border-radius:999px;background:var(--card);box-shadow:var(--shadow);display:inline-flex;align-items:center;font-size:13px;color:var(--mid);transition:color .2s,transform .2s}
+.form a:hover{color:var(--fg);transform:translateY(-1px)}
+
+.credits{margin-top:56px;padding-top:20px;box-shadow:0 -1px 0 var(--line);color:var(--mid);font-size:13.5px;text-wrap:pretty}
+.credits p{margin:0 0 10px}
+footer{margin-top:40px;color:var(--mid);font-size:12.5px}
+@media (max-width:520px){h1{font-size:29px}:root{--tabfs:12px}.bar .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hint{display:block}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{:root,:root[data-theme]{--bg:#fff;--card:#fff;--fg:#000;--mid:#444;--tabline:#999;--chord:#c2410c;color-scheme:light}.top,.bar,.pop,.hint{display:none!important}body{background:#fff;color:#000}.part,.dg{box-shadow:none;border:1px solid #ddd;break-inside:avoid}pre{overflow:visible;white-space:pre;-webkit-mask-image:none;mask-image:none}}
+@view-transition{navigation:auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Site" data-i-label="siteNav">
+    <a href="../#tabs" data-i="back">← Garden</a>
+    <div class="prefs">
+    <button class="themebtn" id="themeBtn" type="button" aria-label="Theme"><svg class="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.3M8 13.2v1.3M1.5 8h1.3M13.2 8h1.3M3.4 3.4l.9.9M11.7 11.7l.9.9M3.4 12.6l.9-.9M11.7 4.3l.9-.9"/></svg><svg class="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z"/></svg><span class="auto" aria-hidden="true"></span></button>
+    <div class="seg" id="lang" role="group" aria-label="Language" data-i-label="langGroup"><button type="button" data-lang="en" aria-pressed="true" aria-label="EN, English">EN</button><button type="button" data-lang="pt" aria-pressed="false" aria-label="PT, Português">PT</button></div>
+    </div>
+  </nav>
+
+  <main>
+  <header>
+    <div class="kicker"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5V3.5l7-1.5v9"/><circle cx="4.2" cy="12.5" r="1.8"/><circle cx="11.2" cy="11" r="1.8"/></svg><span data-i="kicker">Tab · 6-string guitar</span></div>
+    <h1>Preciso Me Encontrar</h1>
+    <p class="by" data-i="by">Candeia · recorded by Cartola</p>
+    <div class="chips">
+      <span class="chip"><span data-i="key">Key</span> <b>Dm</b></span>
+      <span class="chip"><span data-i="tuning">Tuning</span> <b>E A D G B E</b></span>
+      <span class="chip"><span data-i="feel">Feel</span> <b>samba-canção</b></span>
+      <span class="chip"><span data-i="arr">Arrangement</span> <b>Fabio Machado</b></span>
+    </div>
+    <p class="intro" id="intro">The baixaria from <a href="https://www.youtube.com/watch?v=ma8DkQ2TELA" target="_blank" rel="noopener">Fabio Machado's performance ↗</a>, his 6-string adaptation of Dino 7 Cordas' arrangement. Thumb on the bass, fingers on the chords. Spacing in the tabs shows the order of notes, not their length, so keep the video on. Tap a chord name to see its shape.</p>
+  </header>
+
+  <div class="bar" role="toolbar" aria-label="Tab controls" data-i-label="barLabel">
+    <a href="#chords"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="2" width="10" height="12" rx="1.5"/><path d="M6.3 2v12M9.7 2v12M3 5.5h10M3 9h10"/></svg><span class="lbl" data-i="chordsBtn">Chords</span></a>
+    <span class="sep" aria-hidden="true"></span>
+    <button type="button" id="smaller" data-i-label="smaller" aria-label="A−, smaller text">A−</button>
+    <button type="button" id="bigger" data-i-label="bigger" aria-label="A+, larger text">A+</button>
+    <span class="sep" aria-hidden="true"></span>
+    <button type="button" id="scroll" aria-pressed="false"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" id="scrollIcon"><path d="M5 3.5v9l7-4.5z"/></svg><span class="lbl" data-i="scroll">Auto-scroll</span></button>
+    <button type="button" id="slower" data-i-label="slower" aria-label="Slower scroll">−</button>
+    <span class="val" id="speed" aria-live="polite">2×</span>
+    <button type="button" id="faster" data-i-label="faster" aria-label="Faster scroll">+</button>
+  </div>
+
+  <section id="chords">
+    <h2 data-i="chordsTitle">Chords</h2>
+    <p class="note" data-i="chordsNote">Shapes used in this arrangement, in order of appearance. x = string not played, o = open.</p>
+    <div class="chords" id="diagrams"></div>
+    <noscript><p class="note"><a href="tab.txt">Plain-text tab</a></p></noscript>
+    <p class="aka" data-i="aka">Gm6/Bb is written Em7(b5)/Bb on Cifra Club. Same notes.</p>
+  </section>
+
+  <section id="form">
+    <h2 data-i="formTitle">Form</h2>
+    <div class="form" id="formNav"></div>
+  </section>
+
+  <p class="hint" data-i="hint">Swipe a tab sideways to see the rest, or turn your phone.</p>
+  <div id="song"><section id="intro-a"><h2>Intro, part A</h2><p class="note">Same harmony as the verse.</p><div class="part"><p>Dm, Dm/C, Gm6/Bb, then A7 with the F on top (the flat 13) resolving to E.</p><pre>   <span class="c" data-c="Dm">Dm</span>      <span class="c" data-c="Dm/C">Dm/C</span>      <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>              <span class="c" data-c="A7(b13)">A7(b13)</span> <span class="c" data-c="A7">A7</span>
+<span class="s">e|</span>-----<span class="n">1</span>-------<span class="n">1</span>---------<span class="n">0</span>-------------------<span class="n">1</span>---<span class="n">0</span>---|
+<span class="s">B|</span>---<span class="n">3</span>-------<span class="n">3</span>---------<span class="n">3</span>---<span class="n">3</span>---------------<span class="n">2</span>---<span class="n">2</span>---<span class="n">2</span>-|
+<span class="s">G|</span>-<span class="n">2</span>-------<span class="n">2</span>---------<span class="n">0</span>-------<span class="n">0</span>-----------<span class="n">0</span>---<span class="n">0</span>---<span class="n">0</span>---|
+<span class="s">D|</span>-<span class="n">0</span>-----------------<span class="n">2</span>-----------<span class="n">2</span>-----<span class="n">2</span>-------------|
+<span class="s">A|</span>---------<span class="n">3</span>---------<span class="n">1</span>-------------------<span class="n">0</span>-----------|
+<span class="s">E|</span>---------------------------------------------------|</pre></div><div class="part"><p>The bass walks C, B, Bb into Gm6/Bb, then drops to G for Gm6.</p><pre>   <span class="c" data-c="Dm">Dm</span>      <span class="c" data-c="Dm/C">Dm/C</span>    <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>                  <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">e|</span>-----<span class="n">1</span>-------<span class="n">1</span>-------------<span class="n">0</span>-----------------------|
+<span class="s">B|</span>---<span class="n">3</span>-------<span class="n">3</span>---------------<span class="n">3</span>-----------<span class="n">3</span>---<span class="n">3</span>-------|
+<span class="s">G|</span>-<span class="n">2</span>-------<span class="n">2</span>-----------------<span class="n">0</span>-----------<span class="n">3</span>---<span class="n">3</span>-------|
+<span class="s">D|</span>-<span class="n">0</span>-------------------------<span class="n">2</span>-----------<span class="n">2</span>---<span class="n">2</span>-------|
+<span class="s">A|</span>---------<span class="n">3</span>---<span class="n">2</span>---<span class="n">1</span>---------------------------------|
+<span class="s">E|</span>-----------------------------------------<span class="n">3</span>---------|</pre></div><div class="part"><p>Chromatic climb on the low E string (E F F# G G#) into G#°, then A7 and A7/G.</p><pre>                   <span class="c" data-c="G#°">G#°</span>               <span class="c" data-c="A7">A7</span>        <span class="c" data-c="A7/G">A7/G</span>
+<span class="s">e|</span>-----------------------------------------------------------|
+<span class="s">B|</span>-----------------------<span class="n">3</span>---<span class="n">3</span>-------------<span class="n">2</span>---------<span class="n">2</span>-------|
+<span class="s">G|</span>---------------------<span class="n">4</span>---<span class="n">4</span>---<span class="n">4</span>-------<span class="n">0</span>-------------<span class="n">0</span>-------|
+<span class="s">D|</span>-------------------<span class="n">3</span>-----------<span class="n">3</span>---<span class="n">2</span>---<span class="n">2</span>-------<span class="n">2</span>-----------|
+<span class="s">A|</span>-----------------------------------<span class="n">0</span>-----------------------|
+<span class="s">E|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>---------------------------<span class="n">3</span>-------------|</pre></div><div class="part"><p>The caidinha: Dm with the bass falling D, C, B, then Gm6/Bb, A7, A7/C#, Dm.</p><pre>   <span class="c" data-c="Dm">Dm</span>      <span class="c" data-c="Dm/C">Dm/C</span>    <span class="c" data-c="Dm/B">Dm/B</span>    <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>  <span class="c" data-c="A7">A7</span>      <span class="c" data-c="A7/C#">A7/C#</span>   <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>-----<span class="n">1</span>-------<span class="n">1</span>-------<span class="n">1</span>-------<span class="n">0</span>-------<span class="n">0</span>---------------<span class="n">1</span>-----|
+<span class="s">B|</span>---<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">5</span>-------<span class="n">3</span>-------|
+<span class="s">G|</span>-<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>---------|
+<span class="s">D|</span>-<span class="n">0</span>-----------------------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">0</span>---------|
+<span class="s">A|</span>---------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">1</span>-------<span class="n">0</span>-------<span class="n">4</span>-----------------|
+<span class="s">E|</span>-----------------------------------------------------------|</pre></div><div class="part"><p>Line 4: like line 2, but the bass goes straight from G to G#, then A7, A7/C#, Dm.</p><pre>   <span class="c" data-c="Dm">Dm</span>      <span class="c" data-c="Dm/C">Dm/C</span>    <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>  <span class="c" data-c="Gm6">Gm6</span>     <span class="c" data-c="G#°">G#°</span>     <span class="c" data-c="A7">A7</span>      <span class="c" data-c="A7/C#">A7/C#</span>   <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>-------<span class="n">1</span>-------<span class="n">1</span>-------<span class="n">0</span>---------------------------------------<span class="n">1</span>----|
+<span class="s">B|</span>-----<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">5</span>-------<span class="n">3</span>------|
+<span class="s">G|</span>---<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">0</span>-------<span class="n">3</span>-------<span class="n">4</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>--------|
+<span class="s">D|</span>-<span class="n">0</span>---------------<span class="n">2</span>---------<span class="n">2</span>-------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">2</span>-----<span class="n">0</span>----------|
+<span class="s">A|</span>---------<span class="n">3</span>-------<span class="n">1</span>-----------------------<span class="n">0</span>-------<span class="n">4</span>------------------|
+<span class="s">E|</span>-------------------------<span class="n">3</span>-------<span class="n">4</span>----------------------------------|</pre></div></section><section id="intro-b"><h2>Intro, part B</h2><p class="note">Same harmony as the chorus.</p><div class="part"><p>Chromatic climb from the open A up to D#, the Eb° arpeggio, then D7 and D7/C.</p><pre>                            <span class="c" data-c="Eb°">Eb°</span>                   <span class="c" data-c="D7">D7</span>      <span class="c" data-c="D7/C">D7/C</span>
+<span class="s">e|</span>------------------------------------<span class="n">2</span>-----------------<span class="n">2</span>-------<span class="n">2</span>---|
+<span class="s">B|</span>--------------------------------<span class="n">1</span>-----<span class="n">1</span>-------------<span class="n">1</span>-------<span class="n">1</span>-----|
+<span class="s">G|</span>----------------------------<span class="n">2</span>-----------<span class="n">2</span>---------<span class="n">2</span>-------<span class="n">2</span>-------|
+<span class="s">D|</span>----------------------<span class="n">0</span>---<span class="n">1</span>-------------------<span class="n">1</span>-<span class="n">0</span>---------<span class="n">0</span>-------|
+<span class="s">A|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>--------------------------------------<span class="n">3</span>---------|
+<span class="s">E|</span>------------------------------------------------------------------|</pre></div><div class="part"><p>Hold the G minor shape (open D, G and B strings at fret 3). The bass goes Bb, A, G, F#, F, G, F, then open E for C7/E.</p><pre>   <span class="c" data-c="Gm/Bb">Gm/Bb</span>   <span class="c" data-c="Gm/A">Gm/A</span>    <span class="c" data-c="Gm">Gm</span>      <span class="c" data-c="Gm/F#">Gm/F#</span>   <span class="c" data-c="Gm/F">Gm/F</span>    <span class="c" data-c="Gm">Gm</span>      <span class="c" data-c="Gm/F">Gm/F</span>    <span class="c" data-c="C7/E">C7/E</span>
+<span class="s">e|</span>------------------------------------------------------------------|
+<span class="s">B|</span>-----<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">1</span>----|
+<span class="s">G|</span>---<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>------|
+<span class="s">D|</span>-<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>--------|
+<span class="s">A|</span>-<span class="n">1</span>-------<span class="n">0</span>--------------------------------------------------------|
+<span class="s">E|</span>-----------------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">1</span>-------<span class="n">3</span>-------<span class="n">1</span>-------<span class="n">0</span>--------|</pre></div><div class="part"><p>C7 with the bass alternating E, G, C, G (no open high e), then F, Gm6/Bb, A7, Dm.</p><pre>   <span class="c" data-c="C7/E">C7/E</span>    <span class="c" data-c="C7/G">C7/G</span>    <span class="c" data-c="C7">C7</span>      <span class="c" data-c="C7/G">C7/G</span>    <span class="c" data-c="F">F</span>         <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>    <span class="c" data-c="A7">A7</span>      <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>---------------------------------<span class="n">1</span>---------------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">1</span>-----|
+<span class="s">B|</span>-----<span class="n">1</span>-------<span class="n">1</span>-------<span class="n">1</span>-------<span class="n">1</span>---<span class="n">1</span>-------------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">3</span>-------|
+<span class="s">G|</span>---<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-----<span class="n">2</span>-----------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>---------|
+<span class="s">D|</span>-<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">3</span>---------<span class="n">2</span>---------<span class="n">2</span>-------<span class="n">0</span>---------|
+<span class="s">A|</span>-------------------<span class="n">3</span>-------------<span class="n">3</span>---------<span class="n">1</span>---------<span class="n">0</span>-----------------|
+<span class="s">E|</span>-<span class="n">0</span>-------<span class="n">3</span>---------------<span class="n">3</span>-------<span class="n">1</span>-------------------------------------|</pre></div></section><section id="verse"><h2>Verse 1<span class="cue">Deixe-me ir…</span></h2><div class="part"><p>Line 1. Chromatic bass D, C#, C, B, Bb, A, G.</p><pre>   <span class="c" data-c="Dm">Dm</span>        <span class="c" data-c="Dm/C">Dm/C</span>        <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>              <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">e|</span>-----<span class="n">1</span>-----------<span class="n">1</span>-----------<span class="n">0</span>---------------------------|
+<span class="s">B|</span>---<span class="n">3</span>-----------<span class="n">3</span>-----------<span class="n">3</span>---------------<span class="n">3</span>-------------|
+<span class="s">G|</span>-<span class="n">2</span>-----------<span class="n">2</span>-----------<span class="n">0</span>-----------------<span class="n">3</span>-------------|
+<span class="s">D|</span>-<span class="n">0</span>-----------------------<span class="n">2</span>-----------------<span class="n">2</span>-------------|
+<span class="s">A|</span>-------<span class="n">4</span>---<span class="n">3</span>-------<span class="n">2</span>---<span class="n">1</span>-----------<span class="n">0</span>---------------------|
+<span class="s">E|</span>-------------------------------------------<span class="n">3</span>-------------|</pre></div><div class="part"><p>Climb to G#, then the G#° arpeggio he names in the lesson: G#, B, D, F, G#, B, D. It lands on A7. The D can be the open D string instead of A string fret 5. Only verse 1 has this arpeggio.</p><pre>                   <span class="c" data-c="G#°">G#°</span>                           <span class="c" data-c="A7">A7</span>
+<span class="s">e|</span>-----------------------------------------------------<span class="n">0</span>-----|
+<span class="s">B|</span>-----------------------------------------<span class="n">0</span>---<span class="n">3</span>-----<span class="n">2</span>-------|
+<span class="s">G|</span>-------------------------------------<span class="n">1</span>-------------<span class="n">0</span>-------|
+<span class="s">D|</span>---------------------------------<span class="n">3</span>-----------------<span class="n">2</span>-------|
+<span class="s">A|</span>-----------------------<span class="n">2</span>---<span class="n">5</span>-------------------<span class="n">0</span>-----------|
+<span class="s">E|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>-----------------------------------------|</pre></div><div class="part"><p>Descending baixaria over A7: G# A G F E D C# Bb A, up the diminished chord G# B D F, then E C# A G F, landing on Dm/F.</p><pre>   <span class="c" data-c="A7">A7</span>                                            <span class="c" data-c="Dm/F">Dm/F</span>
+<span class="s">e|</span>-----------------------------------------------------------------------|
+<span class="s">B|</span>-----------------------------------------------------------------------|
+<span class="s">G|</span>-<span class="n">1</span>-<span class="n">2</span>-<span class="n">0</span>-----------------------------------------------------------------|
+<span class="s">D|</span>-------<span class="n">3</span>-<span class="n">2</span>-<span class="n">0</span>---------------------<span class="n">0</span>-<span class="n">3</span>-<span class="n">2</span>---------------------------------|
+<span class="s">A|</span>-------------<span class="n">4</span>-<span class="n">1</span>-<span class="n">0</span>-------------<span class="n">2</span>---------<span class="n">4</span>-<span class="n">0</span>---------------------------|
+<span class="s">E|</span>-------------------<span class="n">4</span>-------------------------<span class="n">3</span>-<span class="n">1</span>-----------------------|</pre></div><div class="part"><p>Line 2. Bass F, A, D, C#, C for Dm/C, then D, C#, C, B, Bb chromatic into Gm6/Bb.</p><pre>   <span class="c" data-c="Dm/F">Dm/F</span>    <span class="c" data-c="Dm/A">Dm/A</span>    <span class="c" data-c="Dm">Dm</span>        <span class="c" data-c="Dm/C">Dm/C</span>          <span class="w">D</span>   <span class="w">C#</span>  <span class="w">C</span>   <span class="w">B</span>       <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>    <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">e|</span>-------------<span class="n">1</span>-------<span class="n">1</span>-----------<span class="n">1</span>---------------------------<span class="n">0</span>---------------------|
+<span class="s">B|</span>-----<span class="n">3</span>-------<span class="n">3</span>-----<span class="n">3</span>-----------<span class="n">3</span>---<span class="n">3</span>-------------------------<span class="n">3</span>-----------<span class="n">3</span>---------|
+<span class="s">G|</span>---<span class="n">2</span>-------<span class="n">2</span>-----<span class="n">2</span>-----------<span class="n">2</span>-------<span class="n">2</span>-----------------------<span class="n">0</span>-----------<span class="n">3</span>---------|
+<span class="s">D|</span>-----------------<span class="n">0</span>-----------------------<span class="n">0</span>-------------------<span class="n">2</span>-----------<span class="n">2</span>---------|
+<span class="s">A|</span>---------<span class="n">0</span>---------------<span class="n">4</span>-<span class="n">3</span>-----------------<span class="n">4</span>---<span class="n">3</span>---<span class="n">2</span>-------<span class="n">1</span>-------<span class="n">0</span>-------------|
+<span class="s">E|</span>-<span class="n">1</span>---------------------------------------------------------------------<span class="n">3</span>-----------|</pre></div><div class="part"><p>Climb to G#°, then A7, A7/C# (pinky on B string fret 5) and Dm.</p><pre>                   <span class="c" data-c="G#°">G#°</span>               <span class="c" data-c="A7">A7</span>            <span class="c" data-c="A7/C#">A7/C#</span>     <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>---------------------------------------------<span class="n">0</span>-----------------<span class="n">1</span>---|
+<span class="s">B|</span>-----------------------<span class="n">3</span>---<span class="n">3</span>-----------<span class="n">2</span>-------------<span class="n">5</span>-------<span class="n">3</span>-----|
+<span class="s">G|</span>---------------------<span class="n">4</span>---<span class="n">4</span>---<span class="n">4</span>-------<span class="n">0</span>---------------<span class="n">0</span>-----<span class="n">2</span>-------|
+<span class="s">D|</span>-------------------<span class="n">3</span>-----------<span class="n">3</span>---<span class="n">2</span>-----------------<span class="n">2</span>-----<span class="n">0</span>-------|
+<span class="s">A|</span>-----------------------------------<span class="n">0</span>-------------<span class="n">4</span>-----------------|
+<span class="s">E|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>-------------------------------------------------|</pre></div></section><section id="chorus"><h2>Chorus 1<span class="cue">Quero assistir ao sol nascer…</span></h2><p class="note">Starts like intro part B; the ending changes.</p><div class="part"><p>Chromatic climb from the open A up to D#, the Eb° arpeggio, then D7 and D7/C.</p><pre>                            <span class="c" data-c="Eb°">Eb°</span>                   <span class="c" data-c="D7">D7</span>      <span class="c" data-c="D7/C">D7/C</span>
+<span class="s">e|</span>------------------------------------<span class="n">2</span>-----------------<span class="n">2</span>-------<span class="n">2</span>---|
+<span class="s">B|</span>--------------------------------<span class="n">1</span>-----<span class="n">1</span>-------------<span class="n">1</span>-------<span class="n">1</span>-----|
+<span class="s">G|</span>----------------------------<span class="n">2</span>-----------<span class="n">2</span>---------<span class="n">2</span>-------<span class="n">2</span>-------|
+<span class="s">D|</span>----------------------<span class="n">0</span>---<span class="n">1</span>-------------------<span class="n">1</span>-<span class="n">0</span>---------<span class="n">0</span>-------|
+<span class="s">A|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>--------------------------------------<span class="n">3</span>---------|
+<span class="s">E|</span>------------------------------------------------------------------|</pre></div><div class="part"><p>Hold the G minor shape (open D, G and B strings at fret 3). The bass goes Bb, A, G, F#, F, G, F, then open E for C7/E.</p><pre>   <span class="c" data-c="Gm/Bb">Gm/Bb</span>   <span class="c" data-c="Gm/A">Gm/A</span>    <span class="c" data-c="Gm">Gm</span>      <span class="c" data-c="Gm/F#">Gm/F#</span>   <span class="c" data-c="Gm/F">Gm/F</span>    <span class="c" data-c="Gm">Gm</span>      <span class="c" data-c="Gm/F">Gm/F</span>    <span class="c" data-c="C7/E">C7/E</span>
+<span class="s">e|</span>------------------------------------------------------------------|
+<span class="s">B|</span>-----<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">1</span>----|
+<span class="s">G|</span>---<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>------|
+<span class="s">D|</span>-<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>--------|
+<span class="s">A|</span>-<span class="n">1</span>-------<span class="n">0</span>--------------------------------------------------------|
+<span class="s">E|</span>-----------------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">1</span>-------<span class="n">3</span>-------<span class="n">1</span>-------<span class="n">0</span>--------|</pre></div><div class="part"><p>Bass E, G, C, B, Bb into C7/Bb, back to C7, then F.</p><pre>   <span class="c" data-c="C7/E">C7/E</span>      <span class="w">C</span>   <span class="w">B</span>   <span class="w">Bb</span>          <span class="c" data-c="C7/Bb">C7/Bb</span>     <span class="c" data-c="C7">C7</span>              <span class="c" data-c="F">F</span>
+<span class="s">e|</span>---------------------------------------------------------<span class="n">1</span>-----|
+<span class="s">B|</span>-------<span class="n">1</span>-----------------------<span class="n">1</span>---<span class="n">1</span>---------<span class="n">1</span>-------<span class="n">1</span>---<span class="n">1</span>-----|
+<span class="s">G|</span>-----<span class="n">3</span>-------------------------<span class="n">0</span>-------------<span class="n">3</span>-------<span class="n">3</span>---<span class="n">2</span>-----|
+<span class="s">D|</span>---<span class="n">2</span>---------------------------<span class="n">2</span>-------------<span class="n">2</span>-------<span class="n">2</span>---<span class="n">3</span>-----|
+<span class="s">A|</span>-----------<span class="n">3</span>---<span class="n">2</span>---<span class="n">1</span>-----------<span class="n">1</span>---------<span class="n">3</span>---------------<span class="n">3</span>-----|
+<span class="s">E|</span>-<span class="n">0</span>---<span class="n">3</span>---------------------------------------------------<span class="n">1</span>-----|</pre></div><div class="part"><p>From F, jump to D and go down chromatically: D, C#, C, B, Bb (Gm6/Bb), then A7 and Dm.</p><pre>           <span class="w">D</span>   <span class="w">C#</span>  <span class="w">C</span>   <span class="w">B</span>       <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>  <span class="c" data-c="A7">A7</span>      <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>---------------------------------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">1</span>---|
+<span class="s">B|</span>-------------------------------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">3</span>-----|
+<span class="s">G|</span>-----------------------------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>-------|
+<span class="s">D|</span>---------<span class="n">0</span>-------------------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">0</span>-------|
+<span class="s">A|</span>-------------<span class="n">4</span>---<span class="n">3</span>---<span class="n">2</span>-------<span class="n">1</span>-------<span class="n">0</span>---------------|
+<span class="s">E|</span>-----------------------------------------------------|</pre></div></section><section id="verse-2"><h2>Verse 2</h2><p class="note">Like verse 1, with a block G#° and a shorter line 2.</p><div class="part"><p>Line 1. Chromatic bass D, C#, C, B, Bb, A, G.</p><pre>   <span class="c" data-c="Dm">Dm</span>        <span class="c" data-c="Dm/C">Dm/C</span>        <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>              <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">e|</span>-----<span class="n">1</span>-----------<span class="n">1</span>-----------<span class="n">0</span>---------------------------|
+<span class="s">B|</span>---<span class="n">3</span>-----------<span class="n">3</span>-----------<span class="n">3</span>---------------<span class="n">3</span>-------------|
+<span class="s">G|</span>-<span class="n">2</span>-----------<span class="n">2</span>-----------<span class="n">0</span>-----------------<span class="n">3</span>-------------|
+<span class="s">D|</span>-<span class="n">0</span>-----------------------<span class="n">2</span>-----------------<span class="n">2</span>-------------|
+<span class="s">A|</span>-------<span class="n">4</span>---<span class="n">3</span>-------<span class="n">2</span>---<span class="n">1</span>-----------<span class="n">0</span>---------------------|
+<span class="s">E|</span>-------------------------------------------<span class="n">3</span>-------------|</pre></div><div class="part"><p>Climb to G#°, played as a block chord this time (no arpeggio), then A7 and A7/C#.</p><pre>                   <span class="c" data-c="G#°">G#°</span>               <span class="c" data-c="A7">A7</span>            <span class="c" data-c="A7/C#">A7/C#</span>
+<span class="s">e|</span>---------------------------------------------<span class="n">0</span>---------------------|
+<span class="s">B|</span>-----------------------<span class="n">3</span>---<span class="n">3</span>-----------<span class="n">2</span>-------------<span class="n">5</span>-------------|
+<span class="s">G|</span>---------------------<span class="n">4</span>---<span class="n">4</span>---<span class="n">4</span>-------<span class="n">0</span>---------------<span class="n">0</span>-------------|
+<span class="s">D|</span>-------------------<span class="n">3</span>-----------<span class="n">3</span>---<span class="n">2</span>-----------------<span class="n">2</span>-------------|
+<span class="s">A|</span>-----------------------------------<span class="n">0</span>-------------<span class="n">4</span>-----------------|
+<span class="s">E|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>-------------------------------------------------|</pre></div><div class="part"><p>Descending baixaria over A7: G# A G F E D C# Bb A, up the diminished chord G# B D F, then E C# A G F, landing on Dm/F.</p><pre>   <span class="c" data-c="A7">A7</span>                                            <span class="c" data-c="Dm/F">Dm/F</span>
+<span class="s">e|</span>-----------------------------------------------------------------------|
+<span class="s">B|</span>-----------------------------------------------------------------------|
+<span class="s">G|</span>-<span class="n">1</span>-<span class="n">2</span>-<span class="n">0</span>-----------------------------------------------------------------|
+<span class="s">D|</span>-------<span class="n">3</span>-<span class="n">2</span>-<span class="n">0</span>---------------------<span class="n">0</span>-<span class="n">3</span>-<span class="n">2</span>---------------------------------|
+<span class="s">A|</span>-------------<span class="n">4</span>-<span class="n">1</span>-<span class="n">0</span>-------------<span class="n">2</span>---------<span class="n">4</span>-<span class="n">0</span>---------------------------|
+<span class="s">E|</span>-------------------<span class="n">4</span>-------------------------<span class="n">3</span>-<span class="n">1</span>-----------------------|</pre></div><div class="part"><p>Line 2, shortened: bass F, A, D, C, B, Bb, then A, G into Gm6.</p><pre>   <span class="c" data-c="Dm/F">Dm/F</span>    <span class="c" data-c="Dm/A">Dm/A</span>    <span class="c" data-c="Dm">Dm</span>        <span class="c" data-c="Dm/C">Dm/C</span>      <span class="w">B</span>   <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>    <span class="w">A</span>   <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">e|</span>-------------<span class="n">1</span>---------<span class="n">1</span>---------<span class="n">1</span>-------------<span class="n">0</span>----------------|
+<span class="s">B|</span>-----<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>---------<span class="n">3</span>-------------<span class="n">3</span>-----------<span class="n">3</span>------|
+<span class="s">G|</span>---<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">2</span>---------<span class="n">2</span>-------------<span class="n">0</span>-------------<span class="n">3</span>------|
+<span class="s">D|</span>-----------------<span class="n">0</span>-----------------------<span class="n">2</span>---------------<span class="n">2</span>------|
+<span class="s">A|</span>---------<span class="n">0</span>-----------------<span class="n">3</span>---------<span class="n">2</span>---<span class="n">1</span>---------<span class="n">0</span>------------|
+<span class="s">E|</span>-<span class="n">1</span>-----------------------------------------------------<span class="n">3</span>--------|</pre></div><div class="part"><p>Climb to G#°, then A7, A7/C# (pinky on B string fret 5) and Dm.</p><pre>                   <span class="c" data-c="G#°">G#°</span>               <span class="c" data-c="A7">A7</span>            <span class="c" data-c="A7/C#">A7/C#</span>     <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>---------------------------------------------<span class="n">0</span>-----------------<span class="n">1</span>---|
+<span class="s">B|</span>-----------------------<span class="n">3</span>---<span class="n">3</span>-----------<span class="n">2</span>-------------<span class="n">5</span>-------<span class="n">3</span>-----|
+<span class="s">G|</span>---------------------<span class="n">4</span>---<span class="n">4</span>---<span class="n">4</span>-------<span class="n">0</span>---------------<span class="n">0</span>-----<span class="n">2</span>-------|
+<span class="s">D|</span>-------------------<span class="n">3</span>-----------<span class="n">3</span>---<span class="n">2</span>-----------------<span class="n">2</span>-----<span class="n">0</span>-------|
+<span class="s">A|</span>-----------------------------------<span class="n">0</span>-------------<span class="n">4</span>-----------------|
+<span class="s">E|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>-------------------------------------------------|</pre></div></section><section id="chorus-2"><h2>Chorus 2</h2><p class="note">Starts like chorus 1; the bass rises to C7 and the ending is chromatic from E.</p><div class="part"><p>Chromatic climb from the open A up to D#, the Eb° arpeggio, then D7 and D7/C.</p><pre>                            <span class="c" data-c="Eb°">Eb°</span>                   <span class="c" data-c="D7">D7</span>      <span class="c" data-c="D7/C">D7/C</span>
+<span class="s">e|</span>------------------------------------<span class="n">2</span>-----------------<span class="n">2</span>-------<span class="n">2</span>---|
+<span class="s">B|</span>--------------------------------<span class="n">1</span>-----<span class="n">1</span>-------------<span class="n">1</span>-------<span class="n">1</span>-----|
+<span class="s">G|</span>----------------------------<span class="n">2</span>-----------<span class="n">2</span>---------<span class="n">2</span>-------<span class="n">2</span>-------|
+<span class="s">D|</span>----------------------<span class="n">0</span>---<span class="n">1</span>-------------------<span class="n">1</span>-<span class="n">0</span>---------<span class="n">0</span>-------|
+<span class="s">A|</span>-<span class="n">0</span>---<span class="n">1</span>---<span class="n">2</span>---<span class="n">3</span>---<span class="n">4</span>--------------------------------------<span class="n">3</span>---------|
+<span class="s">E|</span>------------------------------------------------------------------|</pre></div><div class="part"><p>Same G minor bass as before down to F, then it rises G, A, Bb into C7. (In the lesson he also plays a B before C.)</p><pre>   <span class="c" data-c="Gm/Bb">Gm/Bb</span>   <span class="c" data-c="Gm/A">Gm/A</span>    <span class="c" data-c="Gm">Gm</span>      <span class="c" data-c="Gm/F#">Gm/F#</span>   <span class="c" data-c="Gm/F">Gm/F</span>    <span class="w">G</span>   <span class="w">A</span>   <span class="w">Bb</span>  <span class="c" data-c="C7">C7</span>
+<span class="s">e|</span>--------------------------------------------------------------|
+<span class="s">B|</span>-----<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-----------------<span class="n">1</span>------|
+<span class="s">G|</span>---<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------------------<span class="n">3</span>------|
+<span class="s">D|</span>-<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">0</span>---------------------<span class="n">2</span>------|
+<span class="s">A|</span>-<span class="n">1</span>-------<span class="n">0</span>-----------------------------------<span class="n">0</span>---<span class="n">1</span>---<span class="n">3</span>--------|
+<span class="s">E|</span>-----------------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">1</span>-------<span class="n">3</span>--------------------|</pre></div><div class="part"><p>Bass G, C, B, Bb into C7/Bb, back to C7, then F.</p><pre>   <span class="c" data-c="C7/G">C7/G</span>      <span class="w">C</span>   <span class="w">B</span>   <span class="w">Bb</span>        <span class="c" data-c="C7/Bb">C7/Bb</span>     <span class="c" data-c="C7">C7</span>              <span class="c" data-c="F">F</span>
+<span class="s">e|</span>-------------------------------------------------------<span class="n">1</span>-----|
+<span class="s">B|</span>-------<span class="n">1</span>---------------------<span class="n">1</span>---<span class="n">1</span>---------<span class="n">1</span>-------<span class="n">1</span>---<span class="n">1</span>-----|
+<span class="s">G|</span>-----<span class="n">3</span>-----------------------<span class="n">0</span>-------------<span class="n">3</span>-------<span class="n">3</span>---<span class="n">2</span>-----|
+<span class="s">D|</span>-----------------------------<span class="n">2</span>-------------<span class="n">2</span>-------<span class="n">2</span>---<span class="n">3</span>-----|
+<span class="s">A|</span>-----------<span class="n">3</span>---<span class="n">2</span>---<span class="n">1</span>---------<span class="n">1</span>---------<span class="n">3</span>---------------<span class="n">3</span>-----|
+<span class="s">E|</span>-<span class="n">3</span>-----------------------------------------------------<span class="n">1</span>-----|</pre></div><div class="part"><p>Right after F, all chromatic from E: E, Eb, D, C#, C, B, Bb (Gm6/Bb), then A7 and Dm.</p><pre>   <span class="c" data-c="F">F</span>       <span class="w">E</span>   <span class="w">Eb</span>  <span class="w">D</span>   <span class="w">C#</span>  <span class="w">C</span>   <span class="w">B</span>   <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>  <span class="c" data-c="A7">A7</span>      <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>-<span class="n">1</span>-----------------------------------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">1</span>---|
+<span class="s">B|</span>-<span class="n">1</span>---------------------------------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">3</span>-----|
+<span class="s">G|</span>-<span class="n">2</span>-------------------------------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>-------|
+<span class="s">D|</span>-<span class="n">3</span>-------<span class="n">2</span>---<span class="n">1</span>---<span class="n">0</span>---------------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">0</span>-------|
+<span class="s">A|</span>-<span class="n">3</span>-------------------<span class="n">4</span>---<span class="n">3</span>---<span class="n">2</span>---<span class="n">1</span>-------<span class="n">0</span>---------------|
+<span class="s">E|</span>-<span class="n">1</span>-------------------------------------------------------|</pre></div></section><section id="outro"><h2>Final verse</h2><p class="note">Played four times. Slow down on the last pass and end on Dm.</p><div class="part"><p>Bass D, C#, C, B, Bb as in verse 1. On the first pass it then walks D, C, Bb, A into Gm6; later passes go straight Bb, A, G. Then climb to G#° (block chord), A7, A7/C#.</p><pre>   <span class="c" data-c="Dm">Dm</span>      <span class="w">C#</span>  <span class="c" data-c="Dm/C">Dm/C</span>      <span class="w">B</span>   <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>    <span class="w">D</span>   <span class="w">C</span>   <span class="w">Bb</span>  <span class="w">A</span>   <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">e|</span>-------<span class="n">1</span>-----------<span class="n">1</span>-------------<span class="n">0</span>----------------------------|
+<span class="s">B|</span>-----<span class="n">3</span>-----------<span class="n">3</span>-------------<span class="n">3</span>-----------------------<span class="n">3</span>------|
+<span class="s">G|</span>---<span class="n">2</span>-----------<span class="n">2</span>-------------<span class="n">0</span>-------------------------<span class="n">3</span>------|
+<span class="s">D|</span>-<span class="n">0</span>-------------------------<span class="n">2</span>---------<span class="n">0</span>-----------------<span class="n">2</span>------|
+<span class="s">A|</span>---------<span class="n">4</span>---<span class="n">3</span>---------<span class="n">2</span>---<span class="n">1</span>-------------<span class="n">3</span>---<span class="n">1</span>---<span class="n">0</span>------------|
+<span class="s">E|</span>-----------------------------------------------------<span class="n">3</span>--------|</pre></div><div class="part"><p>The baixaria, now ending D, F, E, C#, Bb, A, G, F, E, then D (Dm). It changes a little each pass.</p><pre>   <span class="c" data-c="A7">A7</span>                                          <span class="c" data-c="Dm">Dm</span>
+<span class="s">e|</span>---------------------------------------------------<span class="n">1</span>------|
+<span class="s">B|</span>-------------------------------------------------<span class="n">3</span>--------|
+<span class="s">G|</span>-<span class="n">1</span>-<span class="n">2</span>-<span class="n">0</span>-----------------------------------------<span class="n">2</span>----------|
+<span class="s">D|</span>-------<span class="n">3</span>-<span class="n">2</span>-<span class="n">0</span>-------------<span class="n">0</span>-<span class="n">3</span>-<span class="n">2</span>---------------<span class="n">0</span>------------|
+<span class="s">A|</span>-------------<span class="n">4</span>-<span class="n">1</span>-<span class="n">0</span>-----<span class="n">2</span>-------<span class="n">4</span>-<span class="n">1</span>-<span class="n">0</span>----------------------|
+<span class="s">E|</span>-------------------<span class="n">4</span>-----------------<span class="n">3</span>-<span class="n">1</span>-<span class="n">0</span>----------------|</pre></div></section></div>
+
+  <div class="credits" id="credits"><p>Composed by Candeia and recorded by Cartola. Baixaria by Dino 7 Cordas, adapted to a 6-string guitar by Fabio Machado: <a href="https://www.youtube.com/watch?v=ma8DkQ2TELA" target="_blank" rel="noopener">performance ↗</a> and <a href="https://www.youtube.com/watch?v=oB7fLbsBNG4" target="_blank" rel="noopener">lesson ↗</a>.</p><p>Transcribed from the lesson and checked against his notes and the <a href="https://www.cifraclub.com.br/cartola/preciso-me-encontrar/" target="_blank" rel="noopener">Cifra Club chart ↗</a>. Found a wrong note? Tell me. There's also a <a href="tab.txt">plain-text version</a>.</p></div>
+  </main>
+  <footer data-i="foot">Planted in São Paulo.</footer>
+</div>
+<div class="pop" id="pop" role="tooltip"></div>
+
+<script>
+/* Chord shapes, low E to high e. x = not played. */
+const SHAPES = {
+  'Dm':'xx0231', 'Dm/C':'x30231', 'Gm6/Bb':'x12030', 'A7(b13)':'x02021', 'A7':'x02020', 'Gm6':'3x233x', 'G#°':'4x343x',
+  'A7/G':'3x202x', 'Dm/B':'x20231', 'A7/C#':'x4205x', 'Eb°':'xx1212', 'D7':'xx0212', 'D7/C':'x30212',
+  'Gm/Bb':'x1033x', 'Gm/A':'x0033x', 'Gm':'3x033x', 'Gm/F#':'2x033x', 'Gm/F':'1x033x', 'C7/E':'0x231x', 'C7/G':'3x231x',
+  'C7':'x3231x', 'F':'133211', 'Dm/F':'1x023x', 'Dm/A':'x00231', 'C7/Bb':'x1201x',
+};
+
+const SECTIONS = [
+ {
+  "id": "intro-a",
+  "name": {
+   "en": "Intro, part A",
+   "pt": "Introdução, parte A"
+  },
+  "blocks": [
+   {
+    "ch": "   Dm      Dm/C      Gm6/Bb              A7(b13) A7",
+    "tab": [
+     "e|-----1-------1---------0-------------------1---0---|",
+     "B|---3-------3---------3---3---------------2---2---2-|",
+     "G|-2-------2---------0-------0-----------0---0---0---|",
+     "D|-0-----------------2-----------2-----2-------------|",
+     "A|---------3---------1-------------------0-----------|",
+     "E|---------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Dm, Dm/C, Gm6/Bb, then A7 with the F on top (the flat 13) resolving to E.",
+     "pt": "Dm, Dm/C, Gm6/Bb e A7 com o Fá em cima (13ª menor) resolvendo no Mi."
+    }
+   },
+   {
+    "ch": "   Dm      Dm/C    Gm6/Bb                  Gm6",
+    "tab": [
+     "e|-----1-------1-------------0-----------------------|",
+     "B|---3-------3---------------3-----------3---3-------|",
+     "G|-2-------2-----------------0-----------3---3-------|",
+     "D|-0-------------------------2-----------2---2-------|",
+     "A|---------3---2---1---------------------------------|",
+     "E|-----------------------------------------3---------|"
+    ],
+    "cap": {
+     "en": "The bass walks C, B, Bb into Gm6/Bb, then drops to G for Gm6.",
+     "pt": "O baixo desce Dó, Si, Sib até o Gm6/Bb e cai no Sol do Gm6."
+    }
+   },
+   {
+    "ch": "                   G#°               A7        A7/G",
+    "tab": [
+     "e|-----------------------------------------------------------|",
+     "B|-----------------------3---3-------------2---------2-------|",
+     "G|---------------------4---4---4-------0-------------0-------|",
+     "D|-------------------3-----------3---2---2-------2-----------|",
+     "A|-----------------------------------0-----------------------|",
+     "E|-0---1---2---3---4---------------------------3-------------|"
+    ],
+    "cap": {
+     "en": "Chromatic climb on the low E string (E F F# G G#) into G#°, then A7 and A7/G.",
+     "pt": "Subida cromática no Mi grave (Mi, Fá, Fá#, Sol, Sol#) até o G#°, depois A7 e A7/G."
+    }
+   },
+   {
+    "ch": "   Dm      Dm/C    Dm/B    Gm6/Bb  A7      A7/C#   Dm",
+    "tab": [
+     "e|-----1-------1-------1-------0-------0---------------1-----|",
+     "B|---3-------3-------3-------3-------2-------5-------3-------|",
+     "G|-2-------2-------2-------0-------0-------0-------2---------|",
+     "D|-0-----------------------2-------2-------2-------0---------|",
+     "A|---------3-------2-------1-------0-------4-----------------|",
+     "E|-----------------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "The caidinha: Dm with the bass falling D, C, B, then Gm6/Bb, A7, A7/C#, Dm.",
+     "pt": "A caidinha: Dm com o baixo caindo Ré, Dó, Si, depois Gm6/Bb, A7, A7/C#, Dm."
+    }
+   },
+   {
+    "ch": "   Dm      Dm/C    Gm6/Bb  Gm6     G#°     A7      A7/C#   Dm",
+    "tab": [
+     "e|-------1-------1-------0---------------------------------------1----|",
+     "B|-----3-------3-------3-------3-------3-------2-------5-------3------|",
+     "G|---2-------2-------0-------3-------4-------0-------0-------2--------|",
+     "D|-0---------------2---------2-------3-------2-------2-----0----------|",
+     "A|---------3-------1-----------------------0-------4------------------|",
+     "E|-------------------------3-------4----------------------------------|"
+    ],
+    "cap": {
+     "en": "Line 4: like line 2, but the bass goes straight from G to G#, then A7, A7/C#, Dm.",
+     "pt": "Frase 4: como a frase 2, mas o baixo vai direto do Sol pro Sol#, depois A7, A7/C#, Dm."
+    }
+   }
+  ],
+  "note": {
+   "en": "Same harmony as the verse.",
+   "pt": "Mesma harmonia da primeira parte."
+  }
+ },
+ {
+  "id": "intro-b",
+  "name": {
+   "en": "Intro, part B",
+   "pt": "Introdução, parte B"
+  },
+  "blocks": [
+   {
+    "ch": "                            Eb°                   D7      D7/C",
+    "tab": [
+     "e|------------------------------------2-----------------2-------2---|",
+     "B|--------------------------------1-----1-------------1-------1-----|",
+     "G|----------------------------2-----------2---------2-------2-------|",
+     "D|----------------------0---1-------------------1-0---------0-------|",
+     "A|-0---1---2---3---4--------------------------------------3---------|",
+     "E|------------------------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Chromatic climb from the open A up to D#, the Eb° arpeggio, then D7 and D7/C.",
+     "pt": "Subida cromática do Lá solto até o Ré#, arpejo de Eb°, depois D7 e D7/C."
+    }
+   },
+   {
+    "ch": "   Gm/Bb   Gm/A    Gm      Gm/F#   Gm/F    Gm      Gm/F    C7/E",
+    "tab": [
+     "e|------------------------------------------------------------------|",
+     "B|-----3-------3-------3-------3-------3-------3-------3-------1----|",
+     "G|---3-------3-------3-------3-------3-------3-------3-------3------|",
+     "D|-0-------0-------0-------0-------0-------0-------0-------2--------|",
+     "A|-1-------0--------------------------------------------------------|",
+     "E|-----------------3-------2-------1-------3-------1-------0--------|"
+    ],
+    "cap": {
+     "en": "Hold the G minor shape (open D, G and B strings at fret 3). The bass goes Bb, A, G, F#, F, G, F, then open E for C7/E.",
+     "pt": "Segure a forma de Sol menor (Ré solta, cordas Sol e Si na casa 3). O baixo faz Sib, Lá, Sol, Fá#, Fá, Sol, Fá e cai no Mi solto (C7/E)."
+    }
+   },
+   {
+    "ch": "   C7/E    C7/G    C7      C7/G    F         Gm6/Bb    A7      Dm",
+    "tab": [
+     "e|---------------------------------1---------------0-------0-------1-----|",
+     "B|-----1-------1-------1-------1---1-------------3-------2-------3-------|",
+     "G|---3-------3-------3-------3-----2-----------0-------0-------2---------|",
+     "D|-2-------2-------2-------2-------3---------2---------2-------0---------|",
+     "A|-------------------3-------------3---------1---------0-----------------|",
+     "E|-0-------3---------------3-------1-------------------------------------|"
+    ],
+    "cap": {
+     "en": "C7 with the bass alternating E, G, C, G (no open high e), then F, Gm6/Bb, A7, Dm.",
+     "pt": "C7 com o baixo alternando Mi, Sol, Dó, Sol (sem a primeira corda solta), depois F, Gm6/Bb, A7, Dm."
+    }
+   }
+  ],
+  "note": {
+   "en": "Same harmony as the chorus.",
+   "pt": "Mesma harmonia do refrão."
+  }
+ },
+ {
+  "id": "verse",
+  "name": {
+   "en": "Verse 1",
+   "pt": "Primeira parte"
+  },
+  "blocks": [
+   {
+    "ch": "   Dm        Dm/C        Gm6/Bb              Gm6",
+    "tab": [
+     "e|-----1-----------1-----------0---------------------------|",
+     "B|---3-----------3-----------3---------------3-------------|",
+     "G|-2-----------2-----------0-----------------3-------------|",
+     "D|-0-----------------------2-----------------2-------------|",
+     "A|-------4---3-------2---1-----------0---------------------|",
+     "E|-------------------------------------------3-------------|"
+    ],
+    "cap": {
+     "en": "Line 1. Chromatic bass D, C#, C, B, Bb, A, G.",
+     "pt": "Frase 1. Baixo cromático Ré, Dó#, Dó, Si, Sib, Lá, Sol."
+    }
+   },
+   {
+    "ch": "                   G#°                           A7",
+    "tab": [
+     "e|-----------------------------------------------------0-----|",
+     "B|-----------------------------------------0---3-----2-------|",
+     "G|-------------------------------------1-------------0-------|",
+     "D|---------------------------------3-----------------2-------|",
+     "A|-----------------------2---5-------------------0-----------|",
+     "E|-0---1---2---3---4-----------------------------------------|"
+    ],
+    "cap": {
+     "en": "Climb to G#, then the G#° arpeggio he names in the lesson: G#, B, D, F, G#, B, D. It lands on A7. The D can be the open D string instead of A string fret 5. Only verse 1 has this arpeggio.",
+     "pt": "Sobe até o Sol#, depois o arpejo de G#° que ele canta na aula: Sol#, Si, Ré, Fá, Sol#, Si, Ré. Cai no A7. O Ré pode ser a corda Ré solta no lugar da casa 5 da corda Lá. Só a primeira parte tem esse arpejo."
+    }
+   },
+   {
+    "ch": "   A7                                            Dm/F",
+    "tab": [
+     "e|-----------------------------------------------------------------------|",
+     "B|-----------------------------------------------------------------------|",
+     "G|-1-2-0-----------------------------------------------------------------|",
+     "D|-------3-2-0---------------------0-3-2---------------------------------|",
+     "A|-------------4-1-0-------------2---------4-0---------------------------|",
+     "E|-------------------4-------------------------3-1-----------------------|"
+    ],
+    "cap": {
+     "en": "Descending baixaria over A7: G# A G F E D C# Bb A, up the diminished chord G# B D F, then E C# A G F, landing on Dm/F.",
+     "pt": "Baixaria descendente sobre o A7: Sol# Lá Sol Fá Mi Ré Dó# Sib Lá, sobe o diminuto Sol# Si Ré Fá, depois Mi Dó# Lá Sol Fá, chegando no Dm/F."
+    }
+   },
+   {
+    "ch": "   Dm/F    Dm/A    Dm        Dm/C          D   C#  C   B       Gm6/Bb    Gm6",
+    "tab": [
+     "e|-------------1-------1-----------1---------------------------0---------------------|",
+     "B|-----3-------3-----3-----------3---3-------------------------3-----------3---------|",
+     "G|---2-------2-----2-----------2-------2-----------------------0-----------3---------|",
+     "D|-----------------0-----------------------0-------------------2-----------2---------|",
+     "A|---------0---------------4-3-----------------4---3---2-------1-------0-------------|",
+     "E|-1---------------------------------------------------------------------3-----------|"
+    ],
+    "cap": {
+     "en": "Line 2. Bass F, A, D, C#, C for Dm/C, then D, C#, C, B, Bb chromatic into Gm6/Bb.",
+     "pt": "Frase 2. Baixo Fá, Lá, Ré, Dó#, Dó no Dm/C, depois Ré, Dó#, Dó, Si, Sib cromático até o Gm6/Bb."
+    }
+   },
+   {
+    "ch": "                   G#°               A7            A7/C#     Dm",
+    "tab": [
+     "e|---------------------------------------------0-----------------1---|",
+     "B|-----------------------3---3-----------2-------------5-------3-----|",
+     "G|---------------------4---4---4-------0---------------0-----2-------|",
+     "D|-------------------3-----------3---2-----------------2-----0-------|",
+     "A|-----------------------------------0-------------4-----------------|",
+     "E|-0---1---2---3---4-------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Climb to G#°, then A7, A7/C# (pinky on B string fret 5) and Dm.",
+     "pt": "Subida até o G#°, depois A7, A7/C# (mínimo na casa 5 da corda Si) e Dm."
+    }
+   }
+  ],
+  "cue": "Deixe-me ir…"
+ },
+ {
+  "id": "chorus",
+  "name": {
+   "en": "Chorus 1",
+   "pt": "Refrão 1"
+  },
+  "blocks": [
+   {
+    "ch": "                            Eb°                   D7      D7/C",
+    "tab": [
+     "e|------------------------------------2-----------------2-------2---|",
+     "B|--------------------------------1-----1-------------1-------1-----|",
+     "G|----------------------------2-----------2---------2-------2-------|",
+     "D|----------------------0---1-------------------1-0---------0-------|",
+     "A|-0---1---2---3---4--------------------------------------3---------|",
+     "E|------------------------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Chromatic climb from the open A up to D#, the Eb° arpeggio, then D7 and D7/C.",
+     "pt": "Subida cromática do Lá solto até o Ré#, arpejo de Eb°, depois D7 e D7/C."
+    }
+   },
+   {
+    "ch": "   Gm/Bb   Gm/A    Gm      Gm/F#   Gm/F    Gm      Gm/F    C7/E",
+    "tab": [
+     "e|------------------------------------------------------------------|",
+     "B|-----3-------3-------3-------3-------3-------3-------3-------1----|",
+     "G|---3-------3-------3-------3-------3-------3-------3-------3------|",
+     "D|-0-------0-------0-------0-------0-------0-------0-------2--------|",
+     "A|-1-------0--------------------------------------------------------|",
+     "E|-----------------3-------2-------1-------3-------1-------0--------|"
+    ],
+    "cap": {
+     "en": "Hold the G minor shape (open D, G and B strings at fret 3). The bass goes Bb, A, G, F#, F, G, F, then open E for C7/E.",
+     "pt": "Segure a forma de Sol menor (Ré solta, cordas Sol e Si na casa 3). O baixo faz Sib, Lá, Sol, Fá#, Fá, Sol, Fá e cai no Mi solto (C7/E)."
+    }
+   },
+   {
+    "ch": "   C7/E      C   B   Bb          C7/Bb     C7              F",
+    "tab": [
+     "e|---------------------------------------------------------1-----|",
+     "B|-------1-----------------------1---1---------1-------1---1-----|",
+     "G|-----3-------------------------0-------------3-------3---2-----|",
+     "D|---2---------------------------2-------------2-------2---3-----|",
+     "A|-----------3---2---1-----------1---------3---------------3-----|",
+     "E|-0---3---------------------------------------------------1-----|"
+    ],
+    "cap": {
+     "en": "Bass E, G, C, B, Bb into C7/Bb, back to C7, then F.",
+     "pt": "Baixo Mi, Sol, Dó, Si, Sib até o C7/Bb, volta ao C7 e vai pro F."
+    }
+   },
+   {
+    "ch": "           D   C#  C   B       Gm6/Bb  A7      Dm",
+    "tab": [
+     "e|---------------------------------0-------0-------1---|",
+     "B|-------------------------------3-------2-------3-----|",
+     "G|-----------------------------0-------0-------2-------|",
+     "D|---------0-------------------2-------2-------0-------|",
+     "A|-------------4---3---2-------1-------0---------------|",
+     "E|-----------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "From F, jump to D and go down chromatically: D, C#, C, B, Bb (Gm6/Bb), then A7 and Dm.",
+     "pt": "Do F, pula pro Ré e desce cromático: Ré, Dó#, Dó, Si, Sib (Gm6/Bb), depois A7 e Dm."
+    }
+   }
+  ],
+  "note": {
+   "en": "Starts like intro part B; the ending changes.",
+   "pt": "Começa como a parte B da introdução; o final muda."
+  },
+  "cue": "Quero assistir ao sol nascer…"
+ },
+ {
+  "id": "verse-2",
+  "name": {
+   "en": "Verse 2",
+   "pt": "Segunda parte"
+  },
+  "blocks": [
+   {
+    "ch": "   Dm        Dm/C        Gm6/Bb              Gm6",
+    "tab": [
+     "e|-----1-----------1-----------0---------------------------|",
+     "B|---3-----------3-----------3---------------3-------------|",
+     "G|-2-----------2-----------0-----------------3-------------|",
+     "D|-0-----------------------2-----------------2-------------|",
+     "A|-------4---3-------2---1-----------0---------------------|",
+     "E|-------------------------------------------3-------------|"
+    ],
+    "cap": {
+     "en": "Line 1. Chromatic bass D, C#, C, B, Bb, A, G.",
+     "pt": "Frase 1. Baixo cromático Ré, Dó#, Dó, Si, Sib, Lá, Sol."
+    }
+   },
+   {
+    "ch": "                   G#°               A7            A7/C#",
+    "tab": [
+     "e|---------------------------------------------0---------------------|",
+     "B|-----------------------3---3-----------2-------------5-------------|",
+     "G|---------------------4---4---4-------0---------------0-------------|",
+     "D|-------------------3-----------3---2-----------------2-------------|",
+     "A|-----------------------------------0-------------4-----------------|",
+     "E|-0---1---2---3---4-------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Climb to G#°, played as a block chord this time (no arpeggio), then A7 and A7/C#.",
+     "pt": "Subida até o G#°, desta vez como acorde (sem arpejo), depois A7 e A7/C#."
+    }
+   },
+   {
+    "ch": "   A7                                            Dm/F",
+    "tab": [
+     "e|-----------------------------------------------------------------------|",
+     "B|-----------------------------------------------------------------------|",
+     "G|-1-2-0-----------------------------------------------------------------|",
+     "D|-------3-2-0---------------------0-3-2---------------------------------|",
+     "A|-------------4-1-0-------------2---------4-0---------------------------|",
+     "E|-------------------4-------------------------3-1-----------------------|"
+    ],
+    "cap": {
+     "en": "Descending baixaria over A7: G# A G F E D C# Bb A, up the diminished chord G# B D F, then E C# A G F, landing on Dm/F.",
+     "pt": "Baixaria descendente sobre o A7: Sol# Lá Sol Fá Mi Ré Dó# Sib Lá, sobe o diminuto Sol# Si Ré Fá, depois Mi Dó# Lá Sol Fá, chegando no Dm/F."
+    }
+   },
+   {
+    "ch": "   Dm/F    Dm/A    Dm        Dm/C      B   Gm6/Bb    A   Gm6",
+    "tab": [
+     "e|-------------1---------1---------1-------------0----------------|",
+     "B|-----3-------3-------3---------3-------------3-----------3------|",
+     "G|---2-------2-------2---------2-------------0-------------3------|",
+     "D|-----------------0-----------------------2---------------2------|",
+     "A|---------0-----------------3---------2---1---------0------------|",
+     "E|-1-----------------------------------------------------3--------|"
+    ],
+    "cap": {
+     "en": "Line 2, shortened: bass F, A, D, C, B, Bb, then A, G into Gm6.",
+     "pt": "Frase 2, mais curta: baixo Fá, Lá, Ré, Dó, Si, Sib, depois Lá, Sol até o Gm6."
+    }
+   },
+   {
+    "ch": "                   G#°               A7            A7/C#     Dm",
+    "tab": [
+     "e|---------------------------------------------0-----------------1---|",
+     "B|-----------------------3---3-----------2-------------5-------3-----|",
+     "G|---------------------4---4---4-------0---------------0-----2-------|",
+     "D|-------------------3-----------3---2-----------------2-----0-------|",
+     "A|-----------------------------------0-------------4-----------------|",
+     "E|-0---1---2---3---4-------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Climb to G#°, then A7, A7/C# (pinky on B string fret 5) and Dm.",
+     "pt": "Subida até o G#°, depois A7, A7/C# (mínimo na casa 5 da corda Si) e Dm."
+    }
+   }
+  ],
+  "note": {
+   "en": "Like verse 1, with a block G#° and a shorter line 2.",
+   "pt": "Como a primeira parte, com G#° em acorde e a frase 2 mais curta."
+  }
+ },
+ {
+  "id": "chorus-2",
+  "name": {
+   "en": "Chorus 2",
+   "pt": "Refrão 2"
+  },
+  "blocks": [
+   {
+    "ch": "                            Eb°                   D7      D7/C",
+    "tab": [
+     "e|------------------------------------2-----------------2-------2---|",
+     "B|--------------------------------1-----1-------------1-------1-----|",
+     "G|----------------------------2-----------2---------2-------2-------|",
+     "D|----------------------0---1-------------------1-0---------0-------|",
+     "A|-0---1---2---3---4--------------------------------------3---------|",
+     "E|------------------------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Chromatic climb from the open A up to D#, the Eb° arpeggio, then D7 and D7/C.",
+     "pt": "Subida cromática do Lá solto até o Ré#, arpejo de Eb°, depois D7 e D7/C."
+    }
+   },
+   {
+    "ch": "   Gm/Bb   Gm/A    Gm      Gm/F#   Gm/F    G   A   Bb  C7",
+    "tab": [
+     "e|--------------------------------------------------------------|",
+     "B|-----3-------3-------3-------3-------3-----------------1------|",
+     "G|---3-------3-------3-------3-------3-------------------3------|",
+     "D|-0-------0-------0-------0-------0---------------------2------|",
+     "A|-1-------0-----------------------------------0---1---3--------|",
+     "E|-----------------3-------2-------1-------3--------------------|"
+    ],
+    "cap": {
+     "en": "Same G minor bass as before down to F, then it rises G, A, Bb into C7. (In the lesson he also plays a B before C.)",
+     "pt": "O mesmo baixo de Sol menor até o Fá, depois sobe Sol, Lá, Sib até o C7. (Na aula ele ainda passa pelo Si antes do Dó.)"
+    }
+   },
+   {
+    "ch": "   C7/G      C   B   Bb        C7/Bb     C7              F",
+    "tab": [
+     "e|-------------------------------------------------------1-----|",
+     "B|-------1---------------------1---1---------1-------1---1-----|",
+     "G|-----3-----------------------0-------------3-------3---2-----|",
+     "D|-----------------------------2-------------2-------2---3-----|",
+     "A|-----------3---2---1---------1---------3---------------3-----|",
+     "E|-3-----------------------------------------------------1-----|"
+    ],
+    "cap": {
+     "en": "Bass G, C, B, Bb into C7/Bb, back to C7, then F.",
+     "pt": "Baixo Sol, Dó, Si, Sib até o C7/Bb, volta ao C7 e vai pro F."
+    }
+   },
+   {
+    "ch": "   F       E   Eb  D   C#  C   B   Gm6/Bb  A7      Dm",
+    "tab": [
+     "e|-1-----------------------------------0-------0-------1---|",
+     "B|-1---------------------------------3-------2-------3-----|",
+     "G|-2-------------------------------0-------0-------2-------|",
+     "D|-3-------2---1---0---------------2-------2-------0-------|",
+     "A|-3-------------------4---3---2---1-------0---------------|",
+     "E|-1-------------------------------------------------------|"
+    ],
+    "cap": {
+     "en": "Right after F, all chromatic from E: E, Eb, D, C#, C, B, Bb (Gm6/Bb), then A7 and Dm.",
+     "pt": "Logo depois do F, tudo cromático a partir do Mi: Mi, Mib, Ré, Dó#, Dó, Si, Sib (Gm6/Bb), depois A7 e Dm."
+    }
+   }
+  ],
+  "note": {
+   "en": "Starts like chorus 1; the bass rises to C7 and the ending is chromatic from E.",
+   "pt": "Começa como o refrão 1; o baixo sobe até o C7 e o final é cromático a partir do Mi."
+  }
+ },
+ {
+  "id": "outro",
+  "name": {
+   "en": "Final verse",
+   "pt": "Última parte"
+  },
+  "blocks": [
+   {
+    "ch": "   Dm      C#  Dm/C      B   Gm6/Bb    D   C   Bb  A   Gm6",
+    "tab": [
+     "e|-------1-----------1-------------0----------------------------|",
+     "B|-----3-----------3-------------3-----------------------3------|",
+     "G|---2-----------2-------------0-------------------------3------|",
+     "D|-0-------------------------2---------0-----------------2------|",
+     "A|---------4---3---------2---1-------------3---1---0------------|",
+     "E|-----------------------------------------------------3--------|"
+    ],
+    "cap": {
+     "en": "Bass D, C#, C, B, Bb as in verse 1. On the first pass it then walks D, C, Bb, A into Gm6; later passes go straight Bb, A, G. Then climb to G#° (block chord), A7, A7/C#.",
+     "pt": "Baixo Ré, Dó#, Dó, Si, Sib como na primeira parte. Na primeira volta ele anda Ré, Dó, Sib, Lá até o Gm6; nas outras vai direto Sib, Lá, Sol. Depois sobe até o G#° (acorde), A7, A7/C#."
+    }
+   },
+   {
+    "ch": "   A7                                          Dm",
+    "tab": [
+     "e|---------------------------------------------------1------|",
+     "B|-------------------------------------------------3--------|",
+     "G|-1-2-0-----------------------------------------2----------|",
+     "D|-------3-2-0-------------0-3-2---------------0------------|",
+     "A|-------------4-1-0-----2-------4-1-0----------------------|",
+     "E|-------------------4-----------------3-1-0----------------|"
+    ],
+    "cap": {
+     "en": "The baixaria, now ending D, F, E, C#, Bb, A, G, F, E, then D (Dm). It changes a little each pass.",
+     "pt": "A baixaria, agora terminando Ré, Fá, Mi, Dó#, Sib, Lá, Sol, Fá, Mi e Ré (Dm). Muda um pouco a cada volta."
+    }
+   }
+  ],
+  "note": {
+   "en": "Played four times. Slow down on the last pass and end on Dm.",
+   "pt": "Tocada quatro vezes. Na última, segure o andamento e termine no Dm."
+  }
+ }
+];
+
+const I18N = {
+  en: { docTitle: 'Preciso Me Encontrar · Tab · Guilherme Grigolin', siteNav: 'Site', langGroup: 'Language', barLabel: 'Tab controls', hint: 'Swipe a tab sideways to see the rest, or turn your phone.', back: '← Garden', kicker: 'Tab · 6-string guitar', by: 'Candeia · recorded by Cartola', key: 'Key', tuning: 'Tuning', feel: 'Feel', arr: 'Arrangement',
+        intro: 'The baixaria from <a href="https://www.youtube.com/watch?v=ma8DkQ2TELA" target="_blank" rel="noopener">Fabio Machado\'s performance ↗</a>, his 6-string adaptation of Dino 7 Cordas\' arrangement. Thumb on the bass, fingers on the chords. Spacing in the tabs shows the order of notes, not their length, so keep the video on. Tap a chord name to see its shape.',
+        chordsBtn: 'Chords', smaller: 'A−, smaller text', bigger: 'A+, larger text', scroll: 'Auto-scroll', slower: 'Slower scroll', faster: 'Faster scroll',
+        chordsTitle: 'Chords', chordsNote: 'Shapes used in this arrangement, in order of appearance. x = string not played, o = open.',
+        aka: 'Gm6/Bb is written Em7(b5)/Bb on Cifra Club. Same notes.', formTitle: 'Form', foot: 'Planted in São Paulo.',
+        credits: '<p>Composed by Candeia and recorded by Cartola. Baixaria by Dino 7 Cordas, adapted to a 6-string guitar by Fabio Machado: <a href="https://www.youtube.com/watch?v=ma8DkQ2TELA" target="_blank" rel="noopener">performance ↗</a> and <a href="https://www.youtube.com/watch?v=oB7fLbsBNG4" target="_blank" rel="noopener">lesson ↗</a>.</p><p>Transcribed from the lesson and checked against his notes and the <a href="https://www.cifraclub.com.br/cartola/preciso-me-encontrar/" target="_blank" rel="noopener">Cifra Club chart ↗</a>. Found a wrong note? Tell me. There\'s also a <a href="tab.txt">plain-text version</a>.</p>',
+        toDark: 'Switch to dark theme', toLight: 'Switch to light theme', auto: 'following your device', manual: 'chosen by you. Click again to follow your device', dark: 'Dark', light: 'Light', open: 'open' },
+  pt: { docTitle: 'Preciso Me Encontrar · Tablatura · Guilherme Grigolin', siteNav: 'Site', langGroup: 'Idioma', barLabel: 'Controles da tablatura', hint: 'Arraste a tablatura para o lado para ver o resto, ou vire o celular.', back: '← Jardim', kicker: 'Tablatura · violão 6 cordas', by: 'Candeia · gravada por Cartola', key: 'Tom', tuning: 'Afinação', feel: 'Levada', arr: 'Arranjo',
+        intro: 'A baixaria da <a href="https://www.youtube.com/watch?v=ma8DkQ2TELA" target="_blank" rel="noopener">performance do Fabio Machado ↗</a>, a adaptação dele para 6 cordas do arranjo do Dino 7 Cordas. Polegar no baixo, dedos nos acordes. O espaçamento da tablatura mostra a ordem das notas, não a duração, então deixe o vídeo rodando. Toque no nome de um acorde para ver o desenho.',
+        chordsBtn: 'Acordes', smaller: 'A−, diminuir texto', bigger: 'A+, aumentar texto', scroll: 'Rolagem', slower: 'Rolagem mais lenta', faster: 'Rolagem mais rápida',
+        chordsTitle: 'Acordes', chordsNote: 'Desenhos usados neste arranjo, na ordem em que aparecem. x = corda não tocada, o = solta.',
+        aka: 'No Cifra Club o Gm6/Bb aparece como Em7(b5)/Bb. São as mesmas notas.', formTitle: 'Estrutura', foot: 'Plantado em São Paulo.',
+        credits: '<p>Composição de Candeia, gravada por Cartola. Baixaria do Dino 7 Cordas, adaptada para violão de 6 cordas por Fabio Machado: <a href="https://www.youtube.com/watch?v=ma8DkQ2TELA" target="_blank" rel="noopener">performance ↗</a> e <a href="https://www.youtube.com/watch?v=oB7fLbsBNG4" target="_blank" rel="noopener">aula ↗</a>.</p><p>Transcrita da aula e conferida com as anotações dele e a <a href="https://www.cifraclub.com.br/cartola/preciso-me-encontrar/" target="_blank" rel="noopener">cifra do Cifra Club ↗</a>. Achou uma nota errada? Me avise. Também tem uma <a href="tab.txt">versão em texto puro</a>.</p>',
+        toDark: 'Mudar para o tema escuro', toLight: 'Mudar para o tema claro', auto: 'seguindo o seu dispositivo', manual: 'escolhido por você. Clique de novo para seguir o dispositivo', dark: 'Escuro', light: 'Claro', open: 'solta' },
+};
+let LANG = (() => { try { return JSON.parse(localStorage.getItem('lang')) === 'pt' ? 'pt' : 'en'; } catch { return 'en'; } })();
+const t = (k) => I18N[LANG][k];
+const esc = (s) => String(s).replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+const txt = (v) => (v && typeof v === 'object' ? v[LANG] || v.en : v) || '';
+const slug = (n) => 'ch-' + n.replace(/#/g, 's').replace(/°/g, 'dim').replace(/[^\w]+/g, '-');
+
+/* chord diagram: 6 strings, 4 frets shown; starts at fret 1 (with nut) unless the shape sits higher.
+   A barre is drawn when the lowest fret is held on the outer strings (F). */
+function diagram(name) {
+  const s = SHAPES[name].split(''), fr = s.filter((c) => /\d/.test(c) && c !== '0').map(Number);
+  const hi = Math.max(0, ...fr), lo = fr.length ? Math.min(...fr) : 1, base = hi <= 4 ? 1 : lo, rows = 4;
+  const X = (i) => 13 + i * 10, Y = (r) => 16 + r * 13, cy = (f) => Y(f - base) + 6.5;
+  let g = `<svg viewBox="0 0 76 74" role="img" aria-label="${esc(name)}: ${s.join(' ')}">`;
+  for (let i = 0; i < 6; i++) g += `<line class="str" x1="${X(i)}" y1="${Y(0)}" x2="${X(i)}" y2="${Y(rows)}"/>`;
+  for (let r = 0; r <= rows; r++) g += `<line class="${r === 0 && base === 1 ? 'nut' : 'fret'}" x1="${X(0)}" y1="${Y(r)}" x2="${X(5)}" y2="${Y(r)}"/>`;
+  if (base > 1) g += `<text class="num" x="${X(0) - 5}" y="${Y(0) + 9}" text-anchor="end">${base}fr</text>`;
+  const barre = s[0] === String(lo) && s[5] === String(lo) && s.every((c) => c !== 'x' && c !== '0');
+  if (barre) g += `<rect class="bar" x="${X(0) - 3.9}" y="${cy(lo) - 3.9}" width="${X(5) - X(0) + 7.8}" height="7.8" rx="3.9"/>`;
+  s.forEach((c, i) => {
+    if (c === 'x') g += `<path class="mk" d="M${X(i) - 2.5} 4.5l5 5M${X(i) + 2.5} 4.5l-5 5"/>`;
+    else if (c === '0') g += `<circle class="mk" cx="${X(i)}" cy="7" r="2.6"/>`;
+    else if (!(barre && +c === lo)) g += `<circle class="dot" cx="${X(i)}" cy="${cy(+c)}" r="3.9"/>`;
+  });
+  return g + '</svg>';
+}
+
+/* tab line: string letter, dashes faint, fret numbers bold */
+const tabLine = (l) => `<span class="s">${esc(l.slice(0, 2))}</span>` + esc(l.slice(2)).replace(/\d+/g, (d) => `<span class="n">${d}</span>`);
+/* chord row: known shapes get a diagram popover (mouse and touch; keyboard and screen-reader users have the Chords grid),
+   anything else (bass note names) stays muted */
+const chordLine = (l) => l.replace(/(\S+)|(\s+)/g, (m, word, sp) => sp ? sp : SHAPES[word]
+  ? `<span class="c" data-c="${esc(word)}">${esc(word)}</span>` : `<span class="w">${esc(word)}</span>`);
+const songHTML = () => SECTIONS.map((s) => {
+  const head = `<h2>${esc(txt(s.name))}${s.cue ? `<span class="cue">${esc(s.cue)}</span>` : ''}</h2>${s.note ? `<p class="note">${esc(txt(s.note))}</p>` : ''}`;
+  const parts = s.blocks.map((b) => `<div class="part"><p>${esc(txt(b.cap))}</p><pre>${chordLine(b.ch)}\n${b.tab.map(tabLine).join('\n')}</pre></div>`).join('');
+  return `<section id="${s.id}">${head}${parts}</section>`;
+}).join('');
+
+/* fade the right edge of tab blocks that scroll sideways, until scrolled to the end */
+const markOverflow = () => document.querySelectorAll('#song pre').forEach((p) => {
+  const ov = p.scrollWidth > p.clientWidth + 1;
+  p.classList.toggle('ov', ov);
+  if (ov) p.tabIndex = 0; else p.removeAttribute('tabindex');
+  p.classList.toggle('end', p.scrollLeft + p.clientWidth >= p.scrollWidth - 2);
+});
+
+function render() {
+  const y = scrollY;
+  document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : 'en';
+  document.title = t('docTitle');
+  document.querySelectorAll('[data-i]').forEach((el) => { el.textContent = t(el.dataset.i); });
+  document.querySelectorAll('[data-i-label]').forEach((el) => el.setAttribute('aria-label', t(el.dataset.iLabel)));
+  document.querySelectorAll('#lang button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === LANG));
+  document.getElementById('intro').innerHTML = t('intro');
+  document.getElementById('credits').innerHTML = t('credits');
+
+  const seen = [];
+  SECTIONS.forEach((s) => s.blocks.forEach((b) => b.ch.split(/\s+/).forEach((w) => { if (SHAPES[w] && !seen.includes(w)) seen.push(w); })));
+  document.getElementById('diagrams').innerHTML = seen.map((n) => `<div class="dg" id="${slug(n)}"><b>${esc(n)}</b>${diagram(n)}</div>`).join('');
+  document.getElementById('formNav').innerHTML = SECTIONS.map((s) => `<a href="#${s.id}">${esc(txt(s.name))}</a>`).join('');
+  document.getElementById('song').innerHTML = songHTML();
+  markOverflow();
+  scrollTo(0, y);
+}
+document.querySelectorAll('#lang button').forEach((b) => b.addEventListener('click', () => { LANG = b.dataset.lang; try { localStorage.setItem('lang', JSON.stringify(LANG)); } catch {} render(); }));
+render();
+addEventListener('resize', markOverflow);
+document.getElementById('song').addEventListener('scroll', (e) => { if (e.target.tagName === 'PRE') e.target.classList.toggle('end', e.target.scrollLeft + e.target.clientWidth >= e.target.scrollWidth - 2); }, true);
+
+/* chord popover: hover shows it, a tap or click pins it, Escape or a tap elsewhere closes it */
+(() => {
+  const pop = document.getElementById('pop');
+  let pinned = null;
+  const show = (el) => {
+    const n = el.dataset.c;
+    pop.innerHTML = `<b>${esc(n)}</b>${diagram(n)}<code>${SHAPES[n].split('').join(' ')}</code>`;
+    pop.classList.add('on');
+    const r = el.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+    const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), document.documentElement.clientWidth - w - 8);
+    const above = r.top - h - 8 > 8;
+    pop.style.left = left + scrollX + 'px';
+    pop.style.top = (above ? r.top - h - 8 : r.bottom + 8) + scrollY + 'px';
+  };
+  const hide = () => { pop.classList.remove('on'); if (pinned) pinned.classList.remove('on'); pinned = null; };
+  const song = document.getElementById('song');
+  song.addEventListener('mouseover', (e) => { const c = e.target.closest('.c'); if (c && !pinned) show(c); });
+  song.addEventListener('mouseout', (e) => { if (e.target.closest('.c') && !pinned) pop.classList.remove('on'); });
+  song.addEventListener('click', (e) => {
+    const c = e.target.closest('.c'); if (!c) return;
+    if (pinned === c) return hide();
+    hide(); pinned = c; c.classList.add('on'); show(c);
+  });
+  document.addEventListener('click', (e) => { if (pinned && !e.target.closest('.c')) hide(); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') hide(); });
+  addEventListener('scroll', () => { if (pop.classList.contains('on') && !pinned) pop.classList.remove('on'); }, { passive: true });
+  addEventListener('resize', hide);
+})();
+
+/* text size and auto-scroll, both remembered per browser. Auto-scroll keeps the screen awake and stops on any
+   scroll, tap or key from the reader. */
+(() => {
+  const root = document.documentElement;
+  const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const put = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+  let fs = +get('tabfs') || 0;
+  const applyFs = () => { if (fs) root.style.setProperty('--tabfs', fs + 'px'); else root.style.removeProperty('--tabfs'); markOverflow(); };
+  const cur = () => parseFloat(getComputedStyle(root).getPropertyValue('--tabfs')) || 13;
+  const step = (d) => { fs = Math.min(18, Math.max(9, cur() + d)); applyFs(); put('tabfs', fs); };
+  applyFs();
+  document.getElementById('smaller').addEventListener('click', () => step(-1));
+  document.getElementById('bigger').addEventListener('click', () => step(1));
+
+  const btn = document.getElementById('scroll'), icon = document.getElementById('scrollIcon'), out = document.getElementById('speed');
+  const PLAY = '<path d="M5 3.5v9l7-4.5z"/>', PAUSE = '<path d="M4.5 3.5h2.5v9H4.5zM9 3.5h2.5v9H9z"/>';
+  let speed = Math.min(5, Math.max(1, +get('tabspeed') || 2)), on = false, last = 0, acc = 0, lock = null;
+  out.textContent = speed + '×';
+  const pxs = () => [0, 8, 14, 22, 32, 45][speed];
+  const wake = async (v) => {
+    try {
+      if (v && 'wakeLock' in navigator && !lock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); }
+      if (!v && lock) { await lock.release(); lock = null; }
+    } catch { lock = null; }
+  };
+  const loop = (ts) => {
+    if (!on) return;
+    if (last) {
+      acc += pxs() * Math.min(ts - last, 100) / 1000;
+      const whole = Math.floor(acc);
+      if (whole) { scrollBy(0, whole); acc -= whole; }
+    }
+    last = ts;
+    if (innerHeight + scrollY >= root.scrollHeight - 2) return set(false);
+    requestAnimationFrame(loop);
+  };
+  function set(v) { on = v; last = 0; acc = 0; btn.setAttribute('aria-pressed', v); icon.innerHTML = v ? PAUSE : PLAY; wake(v); if (v) requestAnimationFrame(loop); }
+  btn.addEventListener('click', () => set(!on));
+  const sp = (d) => { speed = Math.min(5, Math.max(1, speed + d)); out.textContent = speed + '×'; put('tabspeed', speed); };
+  document.getElementById('slower').addEventListener('click', () => sp(-1));
+  document.getElementById('faster').addEventListener('click', () => sp(1));
+  // the reader takes over: wheel, touch, a tap outside the toolbar, or a key (not the toolbar's own buttons)
+  const stop = (e) => { if (on && !(e.target.closest && e.target.closest('.bar'))) set(false); };
+  addEventListener('wheel', stop, { passive: true });
+  addEventListener('touchstart', stop, { passive: true });
+  addEventListener('pointerdown', stop);
+  addEventListener('keydown', (e) => { if (!on || (e.target.closest && e.target.closest('.bar'))) return; if (e.key === ' ') e.preventDefault(); set(false); });
+  document.addEventListener('visibilitychange', () => { last = 0; if (on && document.visibilityState === 'visible') wake(true); });
+})();
+
+/* theme: auto (device) by default; a click flips light/dark, and flipping back to the device's choice returns to auto */
+(() => {
+  const root = document.documentElement, btn = document.getElementById('themeBtn'), mq = matchMedia('(prefers-color-scheme: dark)');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const saved = () => { try { const v = localStorage.getItem('theme'); return v === 'light' || v === 'dark' ? v : null; } catch { return null; } };
+  const device = () => (mq.matches ? 'dark' : 'light');
+  const current = () => saved() || device();
+  const paint = () => {
+    const m = current(), auto = !saved();
+    btn.dataset.auto = auto;
+    btn.setAttribute('aria-label', m === 'dark' ? t('toLight') : t('toDark'));
+    btn.title = `${t(m)}, ${auto ? t('auto') : t('manual')}`;
+  };
+  const set = (v) => { if (v) root.dataset.theme = v; else delete root.dataset.theme; try { v ? localStorage.setItem('theme', v) : localStorage.removeItem('theme'); } catch {} paint(); };
+  btn.addEventListener('click', () => {
+    const next = current() === 'dark' ? 'light' : 'dark', value = next === device() ? null : next;
+    if (!document.startViewTransition || reduce) return set(value);
+    const b = btn.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
+    root.style.setProperty('--tx', x + 'px'); root.style.setProperty('--ty', y + 'px');
+    root.style.setProperty('--tr', Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 'px');
+    root.classList.add('theming');
+    document.startViewTransition(() => set(value)).finished.finally(() => root.classList.remove('theming'));
+  });
+  mq.addEventListener('change', paint);
+  addEventListener('storage', (e) => { if (e.key !== 'theme') return; const v = saved(); if (v) root.dataset.theme = v; else delete root.dataset.theme; paint(); });
+  document.querySelectorAll('#lang button').forEach((b) => b.addEventListener('click', paint));
+  paint();
+})();
+</script>
+</body>
+</html>

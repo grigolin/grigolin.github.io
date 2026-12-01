@@ -14,8 +14,8 @@ LH="lighthouse@12.6.1"   # pin the version so runs stay comparable with docs/per
 OUT="lighthouse-reports"
 mkdir -p "$OUT"
 
-for page in "" terminal/ desktop/ garden/; do
-  name="${page%/}"; name="${name:-desk}"
+for page in "" terminal/ desktop/ garden/ garden/preciso-me-encontrar/; do
+  name="${page%/}"; name="${name:-desk}"; name="${name//\//-}"
   for preset in mobile desktop; do
     flag=""; [ "$preset" = desktop ] && flag="--preset=desktop"
     npx -y "$LH" "$BASE/$page" $flag --quiet --output=json --output-path="$OUT/$name-$preset.json" \

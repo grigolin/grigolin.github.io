@@ -14,7 +14,7 @@ What was built in the Nov 2026 redesign, why it is the way it is, and the gotcha
 
 - **Crawlers don't run JS.** The Desk's Experience and Websites tiles are pre-rendered (English) into `#xp` and `#sites`; the script re-renders them on load. **When you change `EXP` or `SITES`, update that static markup too** (render the page and copy each list's `innerHTML`), and keep `llms.txt` in step.
 - `index.html` carries JSON-LD (`ProfilePage` + `WebSite` + `Person`). `sameAs` lists the profiles that represent you; add new ones there.
-- `robots.txt` allows everyone, AI crawlers included. `sitemap.xml` lists `/` and the résumé; add `/garden/` once it has content.
+- `robots.txt` allows everyone, AI crawlers included. `sitemap.xml` lists `/`, `/garden/`, each garden page (e.g. `/garden/preciso-me-encontrar/`) and the résumé.
 - `llms.txt` is a plain-Markdown summary for AI assistants.
 - `images/og.png` is the 1200×630 social card, used by every page.
 - `images/guilherme-grigolin.jpg` (512 px) is the canonical photo: JSON-LD `image`, and linked from the side sites' author pages. `images/avatar.jpg` (112 px) is the Desk avatar. Re-crop both from the same source if the photo changes.
