@@ -17,7 +17,7 @@ Measured on the live site (https://grigolin.org) with Lighthouse 12.6.1, using i
 
 **Re-check, 6 Nov 2026** (after moving the panel and off-by-default tile code to `js/`): Desk 100 / 100 / 100 / 100 on mobile and desktop. Desk mobile FCP 0.9 s, LCP 1.3 s, TBT 0 ms, CLS 0, Speed Index 0.9 s. HTML 120.7 KB raw / 33.9 KB gzipped.
 
-**Tab page, 1 Dec 2026** (`/garden/preciso-me-encontrar/`, live): desktop 100 / 100 / 100 / 100. Mobile was 93 / 100 / 100 / 100 with CLS 0.16 from Geist swapping in late; Geist is now `font-display:optional` there (see `docs/NOTES.md`), and CLS measures 0 with the fonts delayed 1.5 s. Re-run `docs/lighthouse.sh` to confirm on the live site.
+**Tab page, 1 Dec 2026** (`/garden/preciso-me-encontrar/`, live): desktop 100 / 100 / 100 / 100. Mobile was 93 / 100 / 100 / 100 with CLS 0.16 from Geist swapping in late; Geist is now `font-display:optional` there (see `docs/NOTES.md`), and CLS measures 0 with the fonts delayed 1.5 s. Live re-check after the fix: mobile 97–100 / 100 / 100 / 100, CLS 0, LCP 1.4–1.6 s.
 
 The scores before this baseline were Desk mobile 95 / 92 / 100 / 100 (LCP 2.4 s, Speed Index 4.5 s), Terminal mobile 91 (with Google Fonts blocking rendering for an estimated 1.7 s), Garden accessibility 96, and Desktop accessibility 88 at desktop size.
 
