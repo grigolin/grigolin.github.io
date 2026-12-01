@@ -93,7 +93,7 @@ h1{margin:10px 0 0;font-size:34px;font-weight:600;letter-spacing:-.035em;line-he
 .bar .val{font:500 12px/1 var(--mono);color:var(--mid);min-width:3ch;text-align:center}
 @media (pointer:coarse){.bar button,.bar a{height:40px;min-width:40px;justify-content:center;padding:0 10px}.seg button{height:34px;min-width:40px}}
 @media (max-width:520px){.bar{gap:2px;padding:4px;flex-wrap:nowrap}.bar .sep{display:none}.bar button,.bar a{min-width:38px;padding:0 6px}.bar .val{min-width:3ch}}
-@media (max-width:380px){.bar button,.bar a{min-width:34px;padding:0 4px}}
+@media (max-width:380px){.bar button,.bar a{min-width:31px;padding:0 3px}}
 .hint{display:none;margin:0 0 4px;font-size:12.5px;color:var(--mid)}
 
 /* chord diagrams */
@@ -142,7 +142,7 @@ pre .w{color:var(--mid)}
 footer{margin-top:40px;color:var(--mid);font-size:12.5px}
 @media (max-width:520px){h1{font-size:29px}:root{--tabfs:12px}.bar .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hint{display:block}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media print{:root,:root[data-theme]{--bg:#fff;--card:#fff;--fg:#000;--mid:#444;--tabline:#999;--chord:#c2410c;color-scheme:light}.top,.bar,.pop,.hint{display:none!important}body{background:#fff;color:#000}.part,.dg{box-shadow:none;border:1px solid #ddd;break-inside:avoid}pre{overflow:visible;white-space:pre;-webkit-mask-image:none;mask-image:none}}
+@media print{:root,:root[data-theme],:root:not([data-theme=light]){--bg:#fff;--card:#fff;--fg:#000;--mid:#444;--tabline:#999;--chord:#c2410c;color-scheme:light}.top,.bar,.pop,.hint{display:none!important}body{background:#fff;color:#000}.part,.dg{box-shadow:none;border:1px solid #ddd;break-inside:avoid}pre{overflow:visible;white-space:pre;-webkit-mask-image:none;mask-image:none}}
 @view-transition{navigation:auto}
 </style>
 </head>
@@ -243,7 +243,7 @@ footer{margin-top:40px;color:var(--mid);font-size:12.5px}
 <span class="s">B|</span>-----<span class="n">1</span>-------<span class="n">1</span>-------<span class="n">1</span>-------<span class="n">1</span>---<span class="n">1</span>-------------<span class="n">3</span>-------<span class="n">2</span>-------<span class="n">3</span>-------|
 <span class="s">G|</span>---<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-------<span class="n">3</span>-----<span class="n">2</span>-----------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>---------|
 <span class="s">D|</span>-<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">3</span>---------<span class="n">2</span>---------<span class="n">2</span>-------<span class="n">0</span>---------|
-<span class="s">A|</span>-------------------<span class="n">3</span>-------------<span class="n">3</span>---------<span class="n">1</span>---------<span class="n">0</span>-----------------|
+<span class="s">A|</span>-----------------<span class="n">3</span>---------------<span class="n">3</span>---------<span class="n">1</span>---------<span class="n">0</span>-----------------|
 <span class="s">E|</span>-<span class="n">0</span>-------<span class="n">3</span>---------------<span class="n">3</span>-------<span class="n">1</span>-------------------------------------|</pre></div></section><section id="verse"><h2>Verse 1<span class="cue">Deixe-me ir…</span></h2><div class="part"><p>Line 1. Chromatic bass D, C#, C, B, Bb, A, G.</p><pre>   <span class="c" data-c="Dm">Dm</span>        <span class="c" data-c="Dm/C">Dm/C</span>        <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>              <span class="c" data-c="Gm6">Gm6</span>
 <span class="s">e|</span>-----<span class="n">1</span>-----------<span class="n">1</span>-----------<span class="n">0</span>---------------------------|
 <span class="s">B|</span>---<span class="n">3</span>-----------<span class="n">3</span>-----------<span class="n">3</span>---------------<span class="n">3</span>-------------|
@@ -298,13 +298,13 @@ footer{margin-top:40px;color:var(--mid);font-size:12.5px}
 <span class="s">G|</span>-----------------------------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>-------|
 <span class="s">D|</span>---------<span class="n">0</span>-------------------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">0</span>-------|
 <span class="s">A|</span>-------------<span class="n">4</span>---<span class="n">3</span>---<span class="n">2</span>-------<span class="n">1</span>-------<span class="n">0</span>---------------|
-<span class="s">E|</span>-----------------------------------------------------|</pre></div></section><section id="verse-2"><h2>Verse 2</h2><p class="note">Like verse 1, with a block G#° and a shorter line 2.</p><div class="part"><p>Line 1. Chromatic bass D, C#, C, B, Bb, A, G.</p><pre>   <span class="c" data-c="Dm">Dm</span>        <span class="c" data-c="Dm/C">Dm/C</span>        <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>              <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">E|</span>-----------------------------------------------------|</pre></div></section><section id="verse-2"><h2>Verse 2</h2><p class="note">Like verse 1, with the G#° picked from the chord shape and a shorter line 2.</p><div class="part"><p>Line 1. Chromatic bass D, C#, C, B, Bb, A, G.</p><pre>   <span class="c" data-c="Dm">Dm</span>        <span class="c" data-c="Dm/C">Dm/C</span>        <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>              <span class="c" data-c="Gm6">Gm6</span>
 <span class="s">e|</span>-----<span class="n">1</span>-----------<span class="n">1</span>-----------<span class="n">0</span>---------------------------|
 <span class="s">B|</span>---<span class="n">3</span>-----------<span class="n">3</span>-----------<span class="n">3</span>---------------<span class="n">3</span>-------------|
 <span class="s">G|</span>-<span class="n">2</span>-----------<span class="n">2</span>-----------<span class="n">0</span>-----------------<span class="n">3</span>-------------|
 <span class="s">D|</span>-<span class="n">0</span>-----------------------<span class="n">2</span>-----------------<span class="n">2</span>-------------|
 <span class="s">A|</span>-------<span class="n">4</span>---<span class="n">3</span>-------<span class="n">2</span>---<span class="n">1</span>-----------<span class="n">0</span>---------------------|
-<span class="s">E|</span>-------------------------------------------<span class="n">3</span>-------------|</pre></div><div class="part"><p>Climb to G#°, played as a block chord this time (no arpeggio), then A7 and A7/C#.</p><pre>                   <span class="c" data-c="G#°">G#°</span>               <span class="c" data-c="A7">A7</span>            <span class="c" data-c="A7/C#">A7/C#</span>
+<span class="s">E|</span>-------------------------------------------<span class="n">3</span>-------------|</pre></div><div class="part"><p>Climb to G#°, picked from the chord shape this time (not the single-note arpeggio), then A7 and A7/C#.</p><pre>                   <span class="c" data-c="G#°">G#°</span>               <span class="c" data-c="A7">A7</span>            <span class="c" data-c="A7/C#">A7/C#</span>
 <span class="s">e|</span>---------------------------------------------<span class="n">0</span>---------------------|
 <span class="s">B|</span>-----------------------<span class="n">3</span>---<span class="n">3</span>-----------<span class="n">2</span>-------------<span class="n">5</span>-------------|
 <span class="s">G|</span>---------------------<span class="n">4</span>---<span class="n">4</span>---<span class="n">4</span>-------<span class="n">0</span>---------------<span class="n">0</span>-------------|
@@ -352,13 +352,13 @@ footer{margin-top:40px;color:var(--mid);font-size:12.5px}
 <span class="s">G|</span>-<span class="n">2</span>-------------------------------<span class="n">0</span>-------<span class="n">0</span>-------<span class="n">2</span>-------|
 <span class="s">D|</span>-<span class="n">3</span>-------<span class="n">2</span>---<span class="n">1</span>---<span class="n">0</span>---------------<span class="n">2</span>-------<span class="n">2</span>-------<span class="n">0</span>-------|
 <span class="s">A|</span>-<span class="n">3</span>-------------------<span class="n">4</span>---<span class="n">3</span>---<span class="n">2</span>---<span class="n">1</span>-------<span class="n">0</span>---------------|
-<span class="s">E|</span>-<span class="n">1</span>-------------------------------------------------------|</pre></div></section><section id="outro"><h2>Final verse</h2><p class="note">Played four times. Slow down on the last pass and end on Dm.</p><div class="part"><p>Bass D, C#, C, B, Bb as in verse 1. On the first pass it then walks D, C, Bb, A into Gm6; later passes go straight Bb, A, G. Then climb to G#° (block chord), A7, A7/C#.</p><pre>   <span class="c" data-c="Dm">Dm</span>      <span class="w">C#</span>  <span class="c" data-c="Dm/C">Dm/C</span>      <span class="w">B</span>   <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>    <span class="w">D</span>   <span class="w">C</span>   <span class="w">Bb</span>  <span class="w">A</span>   <span class="c" data-c="Gm6">Gm6</span>
+<span class="s">E|</span>-<span class="n">1</span>-------------------------------------------------------|</pre></div></section><section id="outro"><h2>Final verse</h2><p class="note">Played four times. Slow down on the last pass and end on Dm.</p><div class="part"><p>Bass D, C#, C, B, Bb as in verse 1. On the first pass it then walks D, C, Bb, A into Gm6; later passes go straight Bb, A, G. Then climb to G#° (chord shape), A7, A7/C#, as in verse 2.</p><pre>   <span class="c" data-c="Dm">Dm</span>      <span class="w">C#</span>  <span class="c" data-c="Dm/C">Dm/C</span>      <span class="w">B</span>   <span class="c" data-c="Gm6/Bb">Gm6/Bb</span>    <span class="w">D</span>   <span class="w">C</span>   <span class="w">Bb</span>  <span class="w">A</span>   <span class="c" data-c="Gm6">Gm6</span>
 <span class="s">e|</span>-------<span class="n">1</span>-----------<span class="n">1</span>-------------<span class="n">0</span>----------------------------|
 <span class="s">B|</span>-----<span class="n">3</span>-----------<span class="n">3</span>-------------<span class="n">3</span>-----------------------<span class="n">3</span>------|
 <span class="s">G|</span>---<span class="n">2</span>-----------<span class="n">2</span>-------------<span class="n">0</span>-------------------------<span class="n">3</span>------|
 <span class="s">D|</span>-<span class="n">0</span>-------------------------<span class="n">2</span>---------<span class="n">0</span>-----------------<span class="n">2</span>------|
 <span class="s">A|</span>---------<span class="n">4</span>---<span class="n">3</span>---------<span class="n">2</span>---<span class="n">1</span>-------------<span class="n">3</span>---<span class="n">1</span>---<span class="n">0</span>------------|
-<span class="s">E|</span>-----------------------------------------------------<span class="n">3</span>--------|</pre></div><div class="part"><p>The baixaria, now ending D, F, E, C#, Bb, A, G, F, E, then D (Dm). It changes a little each pass.</p><pre>   <span class="c" data-c="A7">A7</span>                                          <span class="c" data-c="Dm">Dm</span>
+<span class="s">E|</span>-----------------------------------------------------<span class="n">3</span>--------|</pre></div><div class="part"><p>The baixaria, now ending B, D, F, E, C#, Bb, A, G, F, E, then D (Dm). It changes a little each pass.</p><pre>   <span class="c" data-c="A7">A7</span>                                          <span class="c" data-c="Dm">Dm</span>
 <span class="s">e|</span>---------------------------------------------------<span class="n">1</span>------|
 <span class="s">B|</span>-------------------------------------------------<span class="n">3</span>--------|
 <span class="s">G|</span>-<span class="n">1</span>-<span class="n">2</span>-<span class="n">0</span>-----------------------------------------<span class="n">2</span>----------|
@@ -370,7 +370,7 @@ footer{margin-top:40px;color:var(--mid);font-size:12.5px}
   </main>
   <footer data-i="foot">Planted in São Paulo.</footer>
 </div>
-<div class="pop" id="pop" role="tooltip"></div>
+<div class="pop" id="pop" aria-hidden="true"></div>
 
 <script>
 /* Chord shapes, low E to high e. x = not played. */
@@ -514,7 +514,7 @@ const SECTIONS = [
      "B|-----1-------1-------1-------1---1-------------3-------2-------3-------|",
      "G|---3-------3-------3-------3-----2-----------0-------0-------2---------|",
      "D|-2-------2-------2-------2-------3---------2---------2-------0---------|",
-     "A|-------------------3-------------3---------1---------0-----------------|",
+     "A|-----------------3---------------3---------1---------0-----------------|",
      "E|-0-------3---------------3-------1-------------------------------------|"
     ],
     "cap": {
@@ -720,8 +720,8 @@ const SECTIONS = [
      "E|-0---1---2---3---4-------------------------------------------------|"
     ],
     "cap": {
-     "en": "Climb to G#°, played as a block chord this time (no arpeggio), then A7 and A7/C#.",
-     "pt": "Subida até o G#°, desta vez como acorde (sem arpejo), depois A7 e A7/C#."
+     "en": "Climb to G#°, picked from the chord shape this time (not the single-note arpeggio), then A7 and A7/C#.",
+     "pt": "Subida até o G#°, desta vez dedilhando a forma do acorde (sem o arpejo de notas soltas), depois A7 e A7/C#."
     }
    },
    {
@@ -771,8 +771,8 @@ const SECTIONS = [
    }
   ],
   "note": {
-   "en": "Like verse 1, with a block G#° and a shorter line 2.",
-   "pt": "Como a primeira parte, com G#° em acorde e a frase 2 mais curta."
+   "en": "Like verse 1, with the G#° picked from the chord shape and a shorter line 2.",
+   "pt": "Como a primeira parte, com o G#° dedilhado na forma do acorde e a frase 2 mais curta."
   }
  },
  {
@@ -866,8 +866,8 @@ const SECTIONS = [
      "E|-----------------------------------------------------3--------|"
     ],
     "cap": {
-     "en": "Bass D, C#, C, B, Bb as in verse 1. On the first pass it then walks D, C, Bb, A into Gm6; later passes go straight Bb, A, G. Then climb to G#° (block chord), A7, A7/C#.",
-     "pt": "Baixo Ré, Dó#, Dó, Si, Sib como na primeira parte. Na primeira volta ele anda Ré, Dó, Sib, Lá até o Gm6; nas outras vai direto Sib, Lá, Sol. Depois sobe até o G#° (acorde), A7, A7/C#."
+     "en": "Bass D, C#, C, B, Bb as in verse 1. On the first pass it then walks D, C, Bb, A into Gm6; later passes go straight Bb, A, G. Then climb to G#° (chord shape), A7, A7/C#, as in verse 2.",
+     "pt": "Baixo Ré, Dó#, Dó, Si, Sib como na primeira parte. Na primeira volta ele anda Ré, Dó, Sib, Lá até o Gm6; nas outras vai direto Sib, Lá, Sol. Depois sobe até o G#° (forma do acorde), A7, A7/C#, como na segunda parte."
     }
    },
    {
@@ -881,8 +881,8 @@ const SECTIONS = [
      "E|-------------------4-----------------3-1-0----------------|"
     ],
     "cap": {
-     "en": "The baixaria, now ending D, F, E, C#, Bb, A, G, F, E, then D (Dm). It changes a little each pass.",
-     "pt": "A baixaria, agora terminando Ré, Fá, Mi, Dó#, Sib, Lá, Sol, Fá, Mi e Ré (Dm). Muda um pouco a cada volta."
+     "en": "The baixaria, now ending B, D, F, E, C#, Bb, A, G, F, E, then D (Dm). It changes a little each pass.",
+     "pt": "A baixaria, agora terminando Si, Ré, Fá, Mi, Dó#, Sib, Lá, Sol, Fá, Mi e Ré (Dm). Muda um pouco a cada volta."
     }
    }
   ],
@@ -951,7 +951,7 @@ const songHTML = () => SECTIONS.map((s) => {
 const markOverflow = () => document.querySelectorAll('#song pre').forEach((p) => {
   const ov = p.scrollWidth > p.clientWidth + 1;
   p.classList.toggle('ov', ov);
-  if (ov) p.tabIndex = 0; else p.removeAttribute('tabindex');
+  if (ov) { p.tabIndex = 0; p.setAttribute('role', 'region'); p.setAttribute('aria-label', (p.closest('section')?.querySelector('h2')?.firstChild?.textContent || '') + ': ' + (p.previousElementSibling?.textContent || '')); } else { p.removeAttribute('tabindex'); p.removeAttribute('role'); p.removeAttribute('aria-label'); }
   p.classList.toggle('end', p.scrollLeft + p.clientWidth >= p.scrollWidth - 2);
 });
 
@@ -1023,12 +1023,17 @@ document.getElementById('song').addEventListener('scroll', (e) => { if (e.target
 
   const btn = document.getElementById('scroll'), icon = document.getElementById('scrollIcon'), out = document.getElementById('speed');
   const PLAY = '<path d="M5 3.5v9l7-4.5z"/>', PAUSE = '<path d="M4.5 3.5h2.5v9H4.5zM9 3.5h2.5v9H9z"/>';
-  let speed = Math.min(5, Math.max(1, +get('tabspeed') || 2)), on = false, last = 0, acc = 0, lock = null;
+  let speed = Math.min(5, Math.max(1, +get('tabspeed') || 2)), on = false, last = 0, acc = 0, lock = null, asking = false;
   out.textContent = speed + '×';
   const pxs = () => [0, 8, 14, 22, 32, 45][speed];
   const wake = async (v) => {
     try {
-      if (v && 'wakeLock' in navigator && !lock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); }
+      if (v && 'wakeLock' in navigator && !lock && !asking) {
+        asking = true;
+        const l = await navigator.wakeLock.request('screen').finally(() => { asking = false; });
+        if (!on) { l.release(); return; } // stopped while the request was pending
+        lock = l; lock.addEventListener('release', () => { lock = null; });
+      }
       if (!v && lock) { await lock.release(); lock = null; }
     } catch { lock = null; }
   };
@@ -1048,10 +1053,11 @@ document.getElementById('song').addEventListener('scroll', (e) => { if (e.target
   const sp = (d) => { speed = Math.min(5, Math.max(1, speed + d)); out.textContent = speed + '×'; put('tabspeed', speed); };
   document.getElementById('slower').addEventListener('click', () => sp(-1));
   document.getElementById('faster').addEventListener('click', () => sp(1));
-  // the reader takes over: wheel, touch, a tap outside the toolbar, or a key (not the toolbar's own buttons)
+  // the reader takes over: any wheel or swipe, a tap outside the toolbar, or a key (not the toolbar's own buttons)
+  const stopAny = () => { if (on) set(false); };
   const stop = (e) => { if (on && !(e.target.closest && e.target.closest('.bar'))) set(false); };
-  addEventListener('wheel', stop, { passive: true });
-  addEventListener('touchstart', stop, { passive: true });
+  addEventListener('wheel', stopAny, { passive: true });
+  addEventListener('touchmove', stopAny, { passive: true });
   addEventListener('pointerdown', stop);
   addEventListener('keydown', (e) => { if (!on || (e.target.closest && e.target.closest('.bar'))) return; if (e.key === ' ') e.preventDefault(); set(false); });
   document.addEventListener('visibilitychange', () => { last = 0; if (on && document.visibilityState === 'visible') wake(true); });
