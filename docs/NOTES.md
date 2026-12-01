@@ -107,7 +107,16 @@ Logos are in `images/logos/`:
 - **Datanis:** a monogram.
 - **The three websites:** their own favicons.
 
+## Song tabs (Garden)
+
+- **Generated pages.** `garden/<song>/index.html` and `tab.txt` come from `scripts/tabs/<song>/build.py`; edit the source and re-run, never the output. The English song, intro and credits are pre-rendered into the HTML (crawlers don't run JS) and the script re-renders on load, so the two always come from the same data.
+- **Accuracy.** Preciso Me Encontrar was transcribed from Fabio Machado's lesson, then checked note by note against the performance audio (Spotify's basic-pitch) and reviewed by agents that convert every fret to a note name and compare it with the captions and chord diagrams. Where the lesson and the performance differ, the tab follows the performance and the caption says so.
+- **Fonts.** The tabs use JetBrains Mono with ligatures off (`font:` shorthand first, then `font-variant-ligatures:none`, or the shorthand resets them). Neither font has ♭, so captions write Bb/Sib. Geist is `font-display:optional` on tab pages: with `swap`, a late Geist rewrapped the intro and shifted the page (CLS 0.16 on live mobile). JetBrains Mono stays `swap`; a monospace fallback doesn't shift anything.
+- **Chord popovers** are hover/tap only and `aria-hidden`; keyboard and screen-reader users get the Chords grid of diagrams. Tab blocks that scroll sideways become focusable, named regions.
+- **Auto-scroll** stops on any wheel or swipe, a tap outside the toolbar, or a key; it holds a screen wake lock while running.
+
 ## How changes were reviewed
 
 - Big changes went through rounds of independent Sonnet reviewers, each with a different focus: the Desk; Terminal, Desktop and Garden; and code, docs and deploy. Fixes were re-verified with Playwright (screenshots, frame-by-frame recordings, pixel diffs between themes) and Lighthouse before merging.
+- The Garden tabs had an Opus review of tab accuracy and code and a Sonnet UI/UX and accessibility review (Playwright and axe at 320–1280 px, both themes, both languages, print).
 - A useful trick for animation bugs: record with Playwright's `recordVideo`, extract frames with `ffmpeg -vf fps=25`, then measure element rects per frame.
