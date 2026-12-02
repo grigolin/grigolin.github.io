@@ -88,7 +88,7 @@ What was built in the Nov 2026 redesign, why it is the way it is, and the gotcha
 - **Public repos linked:** PolymarketOddsConverter, JusBrasil-Scraper, ai-sql-agent, ifsp-resources, neetcode-submissions and ClojureURLShortener.
 - **Private repos, never named or linked:** surebet, bitcoinhub, termoinfinito, flappybird-cv, sniperdeals-landing, pinnacle-poly-bot, CSSDealsMonitor, cadeia-secreta and memoryvive.
 - **Public websites linked on purpose:** surebet.com.br, bitcoinhub.com.br and sniperdeals.com.br.
-- The email guigrigolin@gmail.com is published on purpose (profile tile, copy button).
+- The email guilherme@grigolin.org is published on purpose (profile tile, copy button, JSON-LD, `llms.txt`). It forwards to Gmail through Porkbun email forwarding, and Gmail sends as it through Resend SMTP (`smtp.resend.com`, DKIM `resend._domainkey`, return path `send.grigolin.org`). Keep the Porkbun MX records and those DNS records.
 
 ## Content facts used on the site
 
