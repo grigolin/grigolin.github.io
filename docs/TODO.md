@@ -42,12 +42,12 @@ Open items after the Nov 2026 redesign. They're grouped by who has to act and ro
 
 ## Infrastructure / SEO (optional)
 
-- [ ] **Cache lifetimes.** GitHub Pages sends `max-age=600` on everything. Putting Cloudflare (free) in front of the domain, with long cache rules for `/fonts/*` and `/images/*`, would clear Lighthouse's only remaining warning and speed up repeat visits.
+- [ ] **Cache lifetimes.** GitHub Pages sends `max-age=600` on everything. Putting Cloudflare (free) in front of the domain, with long cache rules for `/fonts/*` and `/images/*`, would clear Lighthouse's only remaining warning and speed up repeat visits. It means moving DNS to a Cloudflare account and replacing Porkbun email forwarding with Cloudflare Email Routing; not worth it at Dec 2026 traffic (about 15 impressions a month).
 - [ ] **Real-user data.** In a few weeks, check https://pagespeed.web.dev for real-user Core Web Vitals, once there's enough traffic.
 - [ ] **Real devices.** Test on Safari/iOS and Firefox: the motion feel, the fallbacks when View Transitions aren't supported, swipe-to-close on the panel sheet, and the Desktop view's dock.
 
-- [ ] **Search check-in (early Dec 2026).** In Search Console: does grigolin.org rank for "Guilherme Grigolin", any structured-data errors, are the side sites' `/sobre` pages indexed. Test the homepage at https://search.google.com/test/rich-results. Check Bing processed the sitemap.
-- [ ] **Résumé PDF metadata.** `resources/resume.pdf` is in the sitemap, but its Author field says "LaTeX with hyperref". Set `pdfauthor={Guilherme Grigolin}` and `pdftitle` in the LaTeX source (not in this repo) and re-export.
+- [ ] **Search check-in (mid-Dec 2026).** On 2 Dec Google ranked grigolin.org 3rd for "Guilherme Grigolin", but through `/desktop/` and `/terminal/`. Those views are now `noindex` (#27) and a recrawl of `/` was requested. Search the name again: the Desk should replace them. Optional: Search Console → Removals for the two views. Still to check: structured-data errors (https://search.google.com/test/rich-results), the side sites' `/sobre` pages indexed, Bing processed the sitemap.
+- [ ] **Résumé PDF metadata.** `resources/resume.pdf` is in the sitemap, but its Author field says "LaTeX with hyperref". Set `pdfauthor={Guilherme Grigolin}` and `pdftitle` in the LaTeX source (not in this repo) and re-export. While there, change the contact email to guilherme@grigolin.org.
 
 ## Housekeeping (your call)
 

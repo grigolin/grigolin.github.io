@@ -5,6 +5,7 @@ What was built in the Nov 2026 redesign, why it is the way it is, and the gotcha
 ## Hosting & deploy
 
 - GitHub Pages serves the `main` branch to **grigolin.org** (see `CNAME`). Deploying means merging a pull request into `main`; the live site updates in about a minute. There's no build step.
+- **Domain and DNS.** grigolin.org is registered at Porkbun, and its DNS is Porkbun's (not a Cloudflare account; the "powered by Cloudflare" label in Porkbun's editor is their backend). It expires 11 Feb 2027; keep auto-renew on, since the domain now carries email. A Dec 2026 review kept .org: Google ranks .org like .com, grigolin.com is aftermarket-priced, and country TLDs (.com.br, .in) would tie the site to one country. A Porkbun wildcard (`*.grigolin.org`) 301-redirects any unknown subdomain to `https://grigolin.org/`; keep it. Subdomains with their own records take priority.
 - Pages serves everything gzipped with `Cache-Control: max-age=600`, which can't be changed (see `docs/TODO.md` for the Cloudflare option).
 - Branches:
   - `archive/index-swiss-and-explorations`: the first design rounds, kept for reference. It has the Index (Swiss) finalist, Atlas, Ruler, Sheet and Ledger, the round-1 snapshots and a gallery at `/v/`.
@@ -88,7 +89,11 @@ What was built in the Nov 2026 redesign, why it is the way it is, and the gotcha
 - **Public repos linked:** PolymarketOddsConverter, JusBrasil-Scraper, ai-sql-agent, ifsp-resources, neetcode-submissions and ClojureURLShortener.
 - **Private repos, never named or linked:** surebet, bitcoinhub, termoinfinito, flappybird-cv, sniperdeals-landing, pinnacle-poly-bot, CSSDealsMonitor, cadeia-secreta and memoryvive.
 - **Public websites linked on purpose:** surebet.com.br, bitcoinhub.com.br and sniperdeals.com.br.
-- The email guilherme@grigolin.org is published on purpose (profile tile, copy button, JSON-LD, `llms.txt`). It forwards to Gmail through Porkbun email forwarding, and Gmail sends as it through Resend SMTP (`smtp.resend.com`, DKIM `resend._domainkey`, return path `send.grigolin.org`). Keep the Porkbun MX records and those DNS records.
+- The email guilherme@grigolin.org is published on purpose (profile tile, copy button, JSON-LD, `llms.txt`).
+  - **Receiving:** Porkbun email forwarding (MX `fwd1`/`fwd2.porkbun.com`) sends `guilherme@` and `g@` to Gmail. It rewrites the envelope sender (SRS), so forwarded mail passes SPF and DMARC. No catch-all.
+  - **Sending:** Gmail "Send mail as" through Resend SMTP (`smtp.resend.com`, port 465, user `resend`, password = a sending-only API key for grigolin.org). DNS: TXT `resend._domainkey` (DKIM), CNAME `send` and `rsend` (return path and SPF). Resend's receiving stays off; turning it on would replace the Porkbun MX records.
+  - **DMARC** is `p=quarantine`, with reports to MXToolbox. Don't delete the Porkbun MX, SPF or Resend records.
+  - If Gmail's storage fills up, mail to this address bounces.
 
 ## Content facts used on the site
 
