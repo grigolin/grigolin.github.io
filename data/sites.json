@@ -1,23 +1,23 @@
 {
   "_readme": "Metrics for the Websites tile on the Desk, rewritten weekly by .github/workflows/site-metrics.yml (scripts/site-metrics.mjs): Google Search clicks and impressions from Search Console over the 30 days ending on `asOf`. null hides a value.",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "sites": {
     "surebet.com.br": {
       "stats": {
-        "clicks_30d": 105,
-        "impressions_30d": 8106
+        "clicks_30d": 109,
+        "impressions_30d": 10001
       }
     },
     "bitcoinhub.com.br": {
       "stats": {
-        "clicks_30d": 8,
-        "impressions_30d": 1013
+        "clicks_30d": 5,
+        "impressions_30d": 495
       }
     },
     "sniperdeals.com.br": {
       "stats": {
-        "clicks_30d": 72,
-        "impressions_30d": 8745
+        "clicks_30d": 71,
+        "impressions_30d": 8912
       }
     }
   }
